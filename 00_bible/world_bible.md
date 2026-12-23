@@ -1,7 +1,7 @@
 # World Bible — Việt Nam Diệt Quỷ Ký
 
 > **Nguồn chân lý (Single Source of Truth)** về bối cảnh, địa lý, lịch sử, hệ thống sức mạnh, pháp khí và luật lệ tâm linh của dự án.
-> Tất cả chi tiết được trích xuất trực tiếp từ 19 chương bản thảo hiện có; các mục chưa rõ được đánh dấu `[Cần bổ sung]`.
+> Tất cả chi tiết được trích xuất trực tiếp từ 24 chương bản thảo hiện có (hết Hồi 2); các mục chưa rõ được đánh dấu `[Cần bổ sung]`.
 
 ---
 
@@ -22,7 +22,7 @@
 | **Làng quê ngoại của Kiều Phương (cách Đà Lạt 30 km)** | Bối cảnh Ch 4–9. | Địa thế **Dưỡng Long Địa** (núi sau hình rồng ấp trứng, nhà Tây Âu cổ kính lát đá hoa cương, người sinh ra tại đây giàu có/quyền lực). |
 | **Căn nhà Hung Trạch trên đồi chè bỏ hoang** | Bối cảnh chính Ch 5–9. | Phạm hàng loạt đại kỵ: **Ngô Công Sơn** bị **cầu đá hình cổ vịt** đớp; đường đâm thẳng cửa (*Kiều xung đại môn*, *Tiền môn hữu trục lộ*); hai ao cá hai bên (*Lưỡng biên trì đường trung tâm lộ / Tự giảo âm đoản lộ*); hai cây liễu (*Tiền môn lưỡng liễu thụ*); địa thế cao trống không tụ khí (*âm phong đoạt mệnh*); đại cục **Bạch Hổ há miệng** (*"Bạch Hổ há miệng huyết quan hiện / Hồn nhập hổ khẩu vĩnh vô môn"* — nhốt cả vong hồn và sinh hồn, không thể cưỡng phá). |
 | **Bệnh xá bỏ hoang ngoại ô Đắk Lắk** | Bối cảnh Hồi Ngoại: Hồi Ức (Ch 10–16, hè năm lớp 9). | Kiến trúc Pháp thuộc mái vòm, xây trên **vùng trũng / Mộ Huyệt** tụ âm. Lặp lại con số **13** (13 phòng tầng 2, phòng khóa trái thứ 13, cầu thang xoắn ốc 13 bậc). Dưới sàn phòng cấp cứu tầng trệt có thang máy ròng rọc dẫn xuống **mật thất tà giáo Satan/Baphomet** (năm 1940–1942) với đường thoát bí mật qua kệ sách. |
-| **Khu Phòng Học Cũ (Trường THPT Quy Nhơn)** | Bối cảnh Hồi 2 (Ch 17–20+, lớp 12). | Bị tách khỏi khu phòng học mới, có lối mòn nhỏ giữa 2 dãy nhà cuối trường, **giếng cổ** giữa sân trống, **gốc cây cổ thụ** đối diện giếng. Hơn 20 năm trước có nữ sinh mặc **áo dài đỏ** tự vẫn vì bị vu oan/bắt nạt; nhà trường đậy bê tông bịt kín không làm lễ bồi hoàn long mạch/rải sỏi thông mạch ngầm, khiến giếng hóa **Tử thủy tụ âm – Thủy sát** (bị nén áp suất hơn 20 năm cho đến khi tấm đan bị nứt xê dịch). |
+| **Khu Phòng Học Cũ (Trường THPT Quy Nhơn)** | Bối cảnh Hồi 2 (Ch 17–24, lớp 12). | Bị tách khỏi khu phòng học mới, có lối mòn nhỏ giữa 2 dãy nhà cuối trường, **giếng cổ** giữa sân trống, **gốc cây cổ thụ** đối diện giếng. Hơn 20 năm trước nữ sinh *Nguyễn Ngọc Lan (12A)* bị vu oan tự vẫn rồi bị bịt giếng sai phép hóa **Tử thủy tụ âm – Thủy sát**. **Trạng thái cuối Ch 24:** Oán khí đã giải, *Ngọc Lan* đã siêu thoát; ông nội Thiên đã làm **lễ cáo Thổ Công, thả thạch anh trắng, tiền cổ, gạo muối trì chú và niêm *Trấn Âm Phù* mới** lên thành đá tổ ong để bồi hoàn long mạch, chờ nhà trường rải sỏi cuội lấp hoàn nguyên đúng phép. |
 
 ---
 
@@ -76,6 +76,11 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 - Dùng bệnh xá thuộc địa làm bình phong cho **thí nghiệm triệu hồi tâm linh** ("ngài" nhập vào thân xác một phụ nữ ngày 20/10/1942) để chống lại quân kháng chiến Việt Nam.
 - Bị Giáo đình (Vatican/Công giáo) dè chừng.
 - `[Cần bổ sung: tên tổ chức tà giáo, mối liên hệ giữa thí nghiệm 1942 và các vụ án hiện tại (đặc biệt là Nữ Y Tá Quỷ & Khu Phòng Học Cũ)]`.
+
+### 4.4. Mạng lưới Tà sư ngầm (Ấn ký phong bì đen — Ch 23–24)
+- **Bản chất:** Mạng lưới tà sư hoạt động ngầm khắp miền Trung và miền Nam, chuyên pha trộn **cấm thuật bản địa** (*Dĩ vật tỏa hồn*, nuôi thủy sát) với **ấn ký tà giáo ngoại lai** (nét xoắn ngược rỉ mùi máu khô, mang âm vận tương đồng với mật thất bệnh xá Đắk Lắk).
+- **Phương thức:** Giao dịch với giới nhà giàu bằng **phong bì đen đóng sáp đỏ** in chìm ký ấn (nhận tiền "xử lý bẩn", bịt miệng oan hồn, nhưng thực chất lợi dụng oán khí kẻ chết oan để nuôi dưỡng các ổ sát khí bí mật).
+- **Manh mối chuyển Hồi 3:** Có đầu mối liên hệ tại một **quận cũ ở TP. Hồ Chí Minh** (nơi Thiên, Kiều Phương và Bảo Mập sắp lên học đại học).
 
 ---
 
