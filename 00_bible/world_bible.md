@@ -22,7 +22,7 @@
 | **Làng quê ngoại của Kiều Phương (cách Đà Lạt 30 km)** | Bối cảnh Ch 4–9. | Địa thế **Dưỡng Long Địa** (núi sau hình rồng ấp trứng, nhà Tây Âu cổ kính lát đá hoa cương, người sinh ra tại đây giàu có/quyền lực). |
 | **Căn nhà Hung Trạch trên đồi chè bỏ hoang** | Bối cảnh chính Ch 5–9. | Phạm hàng loạt đại kỵ: **Ngô Công Sơn** bị **cầu đá hình cổ vịt** đớp; đường đâm thẳng cửa (*Kiều xung đại môn*, *Tiền môn hữu trục lộ*); hai ao cá hai bên (*Lưỡng biên trì đường trung tâm lộ / Tự giảo âm đoản lộ*); hai cây liễu (*Tiền môn lưỡng liễu thụ*); địa thế cao trống không tụ khí (*âm phong đoạt mệnh*); đại cục **Bạch Hổ há miệng** (*"Bạch Hổ há miệng huyết quan hiện / Hồn nhập hổ khẩu vĩnh vô môn"* — nhốt cả vong hồn và sinh hồn, không thể cưỡng phá). |
 | **Bệnh xá bỏ hoang ngoại ô Đắk Lắk** | Bối cảnh Hồi Ngoại: Hồi Ức (Ch 10–16, hè năm lớp 9). | Kiến trúc Pháp thuộc mái vòm, xây trên **vùng trũng / Mộ Huyệt** tụ âm. Lặp lại con số **13** (13 phòng tầng 2, phòng khóa trái thứ 13, cầu thang xoắn ốc 13 bậc). Dưới sàn phòng cấp cứu tầng trệt có thang máy ròng rọc dẫn xuống **mật thất tà giáo Satan/Baphomet** (năm 1940–1942) với đường thoát bí mật qua kệ sách. |
-| **Khu Phòng Học Cũ (Trường THPT Quy Nhơn)** | Bối cảnh Hồi 2 (Ch 17–19, lớp 12). | Bị tách khỏi khu phòng học mới, có lối mòn nhỏ giữa 2 dãy nhà cuối trường, **giếng cổ** giữa sân trống, **gốc cây cổ thụ** đối diện giếng. `[Cần bổ sung: lịch sử thật sự của khu phòng học cũ & nguyên nhân hình thành oán khí]`. |
+| **Khu Phòng Học Cũ (Trường THPT Quy Nhơn)** | Bối cảnh Hồi 2 (Ch 17–20+, lớp 12). | Bị tách khỏi khu phòng học mới, có lối mòn nhỏ giữa 2 dãy nhà cuối trường, **giếng cổ** giữa sân trống, **gốc cây cổ thụ** đối diện giếng. Hơn 20 năm trước có nữ sinh mặc **áo dài đỏ** tự vẫn vì bị vu oan/bắt nạt; nhà trường đậy bê tông bịt kín không làm lễ bồi hoàn long mạch/rải sỏi thông mạch ngầm, khiến giếng hóa **Tử thủy tụ âm – Thủy sát** (bị nén áp suất hơn 20 năm cho đến khi tấm đan bị nứt xê dịch). |
 
 ---
 
@@ -63,10 +63,12 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 ### 4.2. Các loại linh hồn & Quy luật dương hỏa / chính khí
 - **Ba ngọn dương hỏa ("Đăng"):** Một trên đầu, hai trên hai vai. Sợ hãi, đau ốm hoặc làm trái lương tâm khiến dương hỏa yếu đi -> quỷ dễ xâm phạm (*"Người sợ quỷ ba, quỷ sợ người bảy"*).
 - **Sinh hồn:** Hồn rời xác khi còn sống (ví dụ Huyền Tâm, Bạch Ngọc bị kẹt trong Bạch Hổ há miệng dẫn đến chết sau vài ngày; ông bác trú mưa cũng bị giữ sinh hồn).
-- **Hoành tử quỷ / Quỷ treo cổ:** Chết bất đắc kỳ tử, oán khí nặng, cần tìm người thế thân (đánh vào uẩn khúc tâm lý nạn nhân).
+- **Hoành tử quỷ / Quỷ treo cổ / Thủy quỷ:** Chết bất đắc kỳ tử (treo cổ hoặc thủy tai), oán khí nặng, bị chấp niệm **Thế thân sát** (tìm người thế thân). Với oán linh giếng cổ, nó mượn chu kỳ **Thất nhật (7 ngày / tuần thất)** để gom thế thân, tích tụ sát khí hóa **Hồng Y Quỷ**.
+- **Tử thủy tụ âm & Thủy sát:** Giếng bỏ hoang nước đọng tối tăm hóa *tử thủy* (nước chết), trở thành ổ tụ âm khí / "Quỷ môn quan thu nhỏ". Đại kỵ đậy bê tông bịt kín mà không làm lễ bồi hoàn long mạch, rải đá dương/tiền cổ/gạo muối/sỏi cuội thông mạch ngầm — âm sát sẽ bị nén áp suất, bộc phát dữ dội khi bùa trấn nứt vỡ.
+- **Gương kính thuộc Âm:** Bề mặt kính/gương lạnh trong bóng râm mang tính Âm, là vách ngăn mỏng giữa hai cõi. Nhìn trực diện oán linh qua gương/kính khi đang mở Âm dương nhãn bằng ngoại vật là đại kỵ vì hai khí trường móc nối, khiến oán linh nhớ mùi dương khí và lần theo tận nhà.
 - **Báo ứng cuồng ngôn:** Phát ngôn bất kính trực tiếp với quỷ thần có thể bị trừng phạt đúng lời nói (cô giáo bị bác Vinh nhập xé miệng; Lâm Hoàng bị trúng tà ăn phân).
 - **Quỷ khiêng người:** Hiện tượng nạn nhân ngủ một chỗ nhưng tỉnh dậy ở vị trí khác (cả lớp bị đưa từ tầng 1 lên tầng 2 ở Hung Trạch).
-- **Âm dương nhãn:** Có nhiều cách khai mở: **cách dễ nhất là dùng ngoại vật hỗ trợ** (phù, nước tro phù, vật phẩm tạm thời — dùng ở Ch 9 và hồi ức Ch 10–15); **cách chuyên nghiệp là dùng tu vi tu hành của đạo sĩ** để tự khai mở lâu dài (Thiên hiện chưa đạt tới cảnh giới này).
+- **Âm dương nhãn:** Có nhiều cách khai mở: **cách dễ nhất là dùng ngoại vật hỗ trợ** (như **phù hóa thủy** — đốt phù giấy vàng chu sa hòa nước uống/chấm mắt, dùng ở Ch 9, 20 và hồi ức Ch 10–15; nhược điểm: tầm nhìn ngắn, mau rát mắt, hao nguyên khí, không có đạo tâm hộ thể nên dễ bị oán linh cảm ứng ngược); **cách chuyên nghiệp là dùng tu vi tu hành của đạo sĩ** để tự khai mở lâu dài (Thiên hiện chưa đạt tới cảnh giới này).
 - **Hệ thống cảnh giới đạo sĩ / pháp sư:** `[Cần bổ sung]`
 
 ### 4.3. Thế lực Tà giáo Phương Tây (Ch 15)
@@ -91,7 +93,21 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 - **Con dao găm Tây Âu uốn lượn hình rắn:** Lấy từ bàn làm việc trong mật thất bệnh xá Đắk Lắk (Ch 15). Khắc chữ Latin cổ (chú/lời cầu nguyện). Ông nội dặn *"Sử dụng cẩn thận, sau này có thể cháu sẽ cần"* (Ch 16).
 - **Kiếm đồng tiền nhỏ & Kính bát quái** (của ông nội, Thiên mượn/giữ tạm trong hồi ức Đắk Lắk lớp 9 ở Ch 11–14; không mang thường trực ở lớp 11–12).
 - **La bàn phong thủy**, **kiếm gỗ nhỏ cỡ gang tay**, **đoản kiếm gỗ đào**, **xâu tiền đồng ngũ đế**.
-- **Phù chú đã dùng:** Tiêu Tà Phù, Trấn Sát Phù, Thiên Sư Hộ Thân Phù, Ngũ Lôi Phù, Sát Quỷ Phù, Tĩnh Tâm Chú.
+- **Phù chú & khẩu quyết chuẩn của phái Thất Sơn & Đạo gia:**
+
+| Tên phù / chú | Nghĩa Hán-Việt | Công dụng chuẩn | Lưu ý tránh dùng nhầm |
+|---|---|---|---|
+| **Trấn Âm Phù** | 鎮陰符 | Trấn áp âm khí nặng, tử thủy tụ âm, kìm hãm dấu ấn âm sát/Thế Thân Sát trên người sống. | **KHÔNG** dùng nhầm `"Trấn Thủy Phù"` (鎮水符 — chỉ có nghĩa chặn nước vật lý). Chú ý phân biệt **Trấn** (鎮 = áp chế, kìm giữ) với **Chấn** (震 = rung động). |
+| **Trấn Quỷ Phù** | 鎮鬼符 | Định thân, phong ấn hoặc trấn áp trực tiếp ma quỷ, oán linh. | Dùng khi đối đầu trực diện thân thể/vong hồn ác quỷ, lệ quỷ. |
+| **Trấn Sát Phù** | 鎮煞符 | Trấn áp sát khí phong thủy (hung trạch, đất xấu). | Thiên về địa mạch/phong thủy, không thay thế trực tiếp Sát Quỷ Phù. |
+| **Phá Sát Phù** | 破煞符 | Công kích phá vỡ tụ điểm sát khí, oán sát dày đặc. | Phù công phá trường sát khí, khác với trấn giữ. |
+| **Sát Quỷ Phù** | 殺鬼符 | Phù công kích trực tiếp mang tính tiêu diệt quỷ hồn. | Hiệu lực sát thương trực tiếp lên linh thể. |
+| **Tiêu Tà Phù** | 消邪符 | Xua tan tà khí nhẹ, thanh tẩy không gian. | Hợp tẩy uế, không đủ chặn Hồng Y Quỷ hay ổ tử thủy nặng. |
+| **Ngũ Lôi Phù** | 五雷符 | Mượn lôi pháp chí dương đánh bật vong nhập/tà linh. | Phù dương cương mạnh, dùng giải vong nhập hoặc đẩy lùi tà linh. |
+| **Thiên Sư Hộ Thân Phù** | 天師護身符 | Bảo vệ dương hỏa và tâm trí người mang. | Hộ thân phòng vệ cá nhân, không phải phù công kích. |
+| **Khai Nhãn Phù / Phù Hóa Thủy** | 開眼符 | Ngoại vật đốt thành tro hòa nước mở tạm Âm dương nhãn trong thời gian ngắn. | Không có đạo tâm hộ thể; đại kỵ nhìn trực diện oán linh qua gương/kính khi đang mở nhãn. |
+| **Tĩnh Tâm Chú** | 靜心咒 | Ổn định tinh thần, giữ vững đạo tâm chống mê hoặc. | Dùng bằng khẩu quyết/niệm chú để giữ ba ngọn dương hỏa vững. |
+
 - **Nguyên tắc vẽ phù Thất Sơn:** Cần đủ *nhân, thần, niệm*, dùng giấy vàng và chu sa, tưởng tượng hình dạng các vị tổ sư Thất Sơn; vẽ hàng loạt rất tốn sức.
 
 ---

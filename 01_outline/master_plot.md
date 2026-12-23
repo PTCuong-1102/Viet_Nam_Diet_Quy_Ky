@@ -20,15 +20,15 @@
 - **Mốc thời gian hiện tại (mở đầu Ch 10):** Đầu năm lớp 12, **Bảo Mập** chuyển vào lớp Thiên, hai người nhận ra nhau. Hồi ức quay lại hè năm lớp 9 ở Đắk Lắk.
 - **Ch 10–16 (Hồi ức Đắk Lắk):** Thiên đi dạo gặp bệnh xá thời Pháp xây trên Mộ Huyệt, lặp lại con số **13**. Leo vào trong gặp **Nữ Y Tá Quỷ** (Hồng Y Quỷ, vô diện, guốc/giày đỏ, dao giải phẫu). Cứu Bảo Mập khỏi tủ thuốc đè trong phòng cấp cứu tầng trệt. Phát hiện công tắc biểu tượng **Baphomet/Satan** dưới sàn -> mật thất tà giáo thời Thế chiến II. Bảo Mập dịch nhật ký tiếng Pháp (1940–1942): tà giáo triệu hồi "ngài" để chống quân kháng chiến. Thiên lấy **dao găm Tây Âu hình rắn**. Hai đứa thoát qua lối bí mật sau kệ sách. Về khách sạn, ông nội thu/xem dao rồi trả lại, dặn *"sau này có thể cháu sẽ cần"* và âm thầm đi xử lý phần còn lại.
 
-### Hồi 2: Khu Phòng Học Cũ (Ch 17–19+) — *~4.292 từ — ĐANG VIẾT*
+### Hồi 2: Khu Phòng Học Cũ (Ch 17–23+) — *ĐÃ ĐẾN CAO TRÀO QUYẾT CHIẾN*
 - **Ch 17 (Lời đồn):** Thiên – Kiều Phương – Bảo Mập nghe tin đồn về bóng trắng và cặp đôi lớp 12D trốn học bổ túc hẹn hò ở Khu Phòng Học Cũ, ngất xỉu và hét *"quỷ áo đỏ"*.
 - **Ch 18 (Xác Chết Lửng Lơ Dưới Ánh Trăng Chết Chóc):** Tối học bổ túc ở tầng 3 nhìn xuống khu phòng học cũ có giếng cổ. Cả lớp nghe tiếng hét -> phát hiện xác treo cổ của cặp đôi **Nguyễn An & Hà Minh** trên gốc cây cổ thụ, mặt trắng bệch, cười rách mang tai.
 - **Ch 19 (Tử Thần Gõ Cửa):** Cảnh sát kết luận tự sát (dù mặc đồ trắng, không thư tuyệt mệnh). Tin đồn lan rộng (có nữ sinh thấy bóng *ma vô diện* mặc đồ trắng, thoáng màu đỏ gần góc cầu thang). Đúng **7 ngày sau**, giữa giờ ra chơi, một học sinh **rơi từ lầu 4** xuống đất tử vong đầy máu me.
-- **Ch 20 trở đi:** `[Cần bổ sung]` — Đề xuất hướng triển khai:
-  1. Xác định danh tính nạn nhân rơi lầu 4 & mối liên hệ với An – Minh (nạn nhân có nhìn thấy nụ cười/vào khu phòng học cũ không?).
-  2. Khám phá thực tế bên trong **Khu Phòng Học Cũ** và **cái giếng cổ**.
-  3. Giải thích nguồn gốc **"quỷ áo đỏ"** và **bóng ma vô diện** tại Khu Phòng Học Cũ (độc lập với Nữ Y Tá Quỷ Đắk Lắk).
-  4. Điểm chuyển giao cho Thiên dùng đến **Tịnh Sát đao**, **Ngũ Hành Dưỡng Hồn Quan** hoặc **dao găm hình rắn** lần đầu tiên thực chiến!
+- **Ch 20 (Dấu Vết Trên Lầu Bốn):** Xác định nạn nhân là nữ sinh 12D ở Ch 19, kẽ móng tay dính bùn giếng cổ. Thiên mở tạm Âm dương nhãn bằng *phù hóa thủy* trên lầu 4 thấy dấu tay kéo ngược và dải âm khí dẫn xuống giếng cổ, bị bóng ma vô diện nhìn lại qua tấm kính. Bác bảo vệ kể án mạng nữ sinh áo dài đỏ nhảy giếng 20 năm trước và việc nhóm **Lâm Hoàng** gần đây làm nứt tấm đan bê tông & xê dịch bùa trấn. Ông nội đi tỉnh 3–4 ngày, cảnh báo đại kỵ gương kính và để lại phù chú. Nửa đêm Bảo Mập gọi cầu cứu bị cắt ngang; Thiên cầm **Tịnh Sát đao** lao đi.
+- **Ch 21 (Tịnh Sát Xuất Vỏ):** Thiên phá *quỷ đè bóng*, *Thủy quỷ kéo giò* và *Âm kính dẫn thủy* tại nhà Bảo Mập (gãy đoản kiếm gỗ đào; còn `4` phù khai nhãn, `1` Trấn Âm Phù, `1` Phá Sát Phù). Rút **Tịnh Sát đao** thực chiến lần đầu kèm phản xung tu vi, đẩy lùi phân thân oán linh về trường cùng lời rít ***"Trả lại… cho ta…"***. Cổ chân Bảo Mập dính **dấu ấn Thế Thân Sát**; sáng ra đàn em Lâm Hoàng nhập viện gào chuyện đồ lấy ở giếng, còn Lâm Hoàng nghỉ học biệt tích.
+- **Ch 22 (Di Vật Dưới Miệng Giếng — ĐÃ CÓ BẢN THẢO):** Hỏi cung Minh Tuấn (đàn em Lâm Hoàng) ở bệnh viện tỉnh → chạm trán Lâm Hoàng tại nhà vườn ngoại ô → thu chiếc trâm bạc khóa hồn khắc tên *Ngọc Lan* đã bị bẻ gãy đôi + dính máu (*Huyết dẫn âm sát*, *Dĩ vật tỏa hồn*) → phơi bày bố Lâm Hoàng (Lâm Thành Đạt) đứng sau vụ án 20 năm trước → phù Trấn Âm Phù thứ 2 trên chân Bảo Mập chịu *phù phản phệ* cháy xém rút ngắn hạn sống xuống ngay đêm nay; Kiều Phương gửi ảnh Khu Phòng Học Cũ sáng đèn đỏ và cánh cổng lối mòn mở toang chờ sẵn!
+- **Ch 23 (Đêm Phá Trận Giếng Cổ — ĐÃ CÓ BẢN THẢO):** Thiên nhắn Kiều Phương về thẳng nhà, dìu Bảo Mập cùng Lâm Hoàng lẻn vào Khu Phòng Học Cũ (bác bảo vệ gục bất tỉnh do *quỷ đè bóng*, cổng sắt tự sập khóa, hàng chục ô kính cắt điện hơn 20 năm rực đỏ phản chiếu *Âm kính dẫn thủy* cùng bàn tay ướt trượt xuống). Tấm đan giếng bị hất văng, cột tử thủy phun trào. Thiên dán lá Trấn Âm Phù cuối (`0/3`) hộ tâm Bảo Mập, đốt `1` phù khai nhãn (`3/5` còn lại) thấy ổ thủy sát & bóng treo cổ cười rách mang tai. Lâm Hoàng phản đòn hèn nhát giật ba lô trâm bạc quăng về phía Bảo Mập làm mồi nhử kích nổ sóng tử thủy; Thiên tung Phá Sát Phù cuối (`0/2`) cứu bạn rồi bị oán linh siết cổ cùng Lâm Hoàng. Cận tử phát hiện sợi xích âm khí ghim cổ Ngọc Lan vào **tấm bùa đồng đen của gã tà sư 2004** dưới khe đá tổ ong; Thiên liều rút *Tịnh Sát đao* lần 2 (lòng bàn tay phải nứt toác rướm máu vì phản xung) chém vỡ đôi tấm bùa đồng đen, đứt xích âm khí. Giơ trâm bạc, ảnh thẻ 12A, đơn kêu oan 2004 và ép Lâm Hoàng quỳ đối diện; sau 5 giây nghẹt thở, Ngọc Lan tỉnh thức thu hồi **Thế Thân Sát** cứu Bảo Mập và tự nguyện vào phòng **`1/200`** của **`Ngũ Hành Dưỡng Hồn Quan`**. Hook cuối chương: ký ấn tà thuật mặt sau mảnh bùa đồng đen ấm nóng rỉ mùi máu khô, Lâm Hoàng tái mét nhận ra từng thấy dấu đó trên **tập phong bì đen trong két sắt của bố (*Lâm Thành Đạt*)**.
+- **Ch 24 trở đi:** `[Cần bổ sung]` — Khép Hồi 2 & mở cầu Hồi 3 (ông nội trở về siêu độ *Nguyễn Ngọc Lan*, giải mã lai lịch gã tà sư đứng sau *Lâm Thành Đạt* & tập phong bì đen trong két sắt).
 
 ---
 
@@ -45,10 +45,11 @@
 | **Lý do tiệm quan tài ở Gia Lai cứ mở cửa 1 ngày là có người chết** | Ch 2 | Chưa giải thích (có thể là trùng hợp hoặc plot hook) |
 | **Sư đệ của ông nội ở Thôn "Quỷ"** | Ch 2 | Chưa xuất hiện lại |
 | **Bảo khố Thất Sơn** (*không giới hạn số lần gặp*) | Ch 3 | Mới gặp 1 lần |
-| **Tịnh Sát đao** | Ch 3 | Chưa rút ra thực chiến |
-| **Ngũ Hành Dưỡng Hồn Quan (200 phòng)** | Ch 3 | Chưa thu phục/dưỡng bất kỳ quỷ/yêu nào |
+| **Tịnh Sát đao** | Ch 3 | Đã xuất vỏ thực chiến 2 lần (Ch 21 & Ch 23); lần 2 gây nứt toác lòng bàn tay phải vì phản xung sát khí khi chém vỡ bùa đồng đen tà sư |
+| **Ngũ Hành Dưỡng Hồn Quan (200 phòng)** | Ch 3 | **Đã khai dụng phòng `1/200` (Ch 23):** chứa chân hồn *Nguyễn Ngọc Lan* tự nguyện chờ siêu độ |
 | **Căn phòng khóa trái số 13 ở tầng 2 bệnh xá Đắk Lắk** | Ch 13, Ch 15 | Chưa mở, chưa biết ông nội đã xử lý ra sao |
 | **Tà giáo Satan/Baphomet & thí nghiệm "ngài" nhập xác ngày 20/10/1942** | Ch 15 | Chưa rõ quy mô các trụ sở khác tại Việt Nam |
 | **Con dao găm Tây Âu hình rắn khắc chữ Latin cổ** | Ch 15–16 | Ông nội dặn "sau này sẽ cần" |
-| **Bóng ma vô diện (mặc đồ trắng, thoáng màu đỏ) trong lời đồn trường học Quy Nhơn** | Ch 19 | Thực thể riêng của Hồi 2 (tách khỏi Nữ Y Tá Quỷ Đắk Lắk) |
-| **Chu kỳ chết 7 ngày tại trường THPT Quy Nhơn & danh tính nạn nhân rơi lầu 4** | Ch 19 | Cliffhanger đang mở |
+| **Bóng ma vô diện / Oán linh áo dài đỏ giếng cổ & chiếc trâm bạc khóa hồn** | Ch 19–23 | **Đã giải xiềng & hóa giải tại Ch 23** (*Nguyễn Ngọc Lan* tự nguyện vào phòng 1/200 *Ngũ Hành Dưỡng Hồn Quan*, chờ ông nội lập đàn siêu độ ở Ch 24) |
+| **Dấu ấn Thế Thân Sát trên cổ chân Bảo Mập** | Ch 21–23 | **Đã giải sạch (Ch 23)** khi *Nguyễn Ngọc Lan* thu hồi |
+| **Mảnh bùa đồng đen tà sư & tập phong bì đen trong két sắt *Lâm Thành Đạt*** | Ch 23 | **Chưa giải gỡ** — Ký ấn tà thuật cổ quái rỉ máu khô ấm nóng bất thường, nối thẳng sang Ch 24 & mở cầu Hồi 3 |

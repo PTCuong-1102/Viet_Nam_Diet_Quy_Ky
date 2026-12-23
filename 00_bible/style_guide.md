@@ -57,6 +57,8 @@
 | `răng dạy` | `răn dạy` |
 | `nhỏm` / `nhẻ` / `hoản` | `nhỏm` -> `nhõm`, `hoản` -> `hoảng` |
 | `Ngũ Hành Dưỡng Hồn Quang` | `Ngũ Hành Dưỡng Hồn Quan` (Quan = quan tài) |
+| `Trấn Thủy Phù` *(sai ngữ cảnh ma quỷ)* | **`Trấn Âm Phù`** (鎮陰符 — trấn âm khí/tử thủy tụ âm/dấu ấn âm sát) hoặc **`Trấn Quỷ Phù`** (鎮鬼符 — trấn trực tiếp quỷ hồn). Tránh viết nhầm `Chấn` (震) thay vì `Trấn` (鎮). |
+| `phù phản phím` | `phù phản phệ` (符反噬 — linh lực phù bị sát khí đánh sụp từ bên trong) |
 | `trờ nên` | `trở nên` |
 | `sản khoái` | `sảng khoái` |
 | `chuyền đạo` | `truyền đạo` |
