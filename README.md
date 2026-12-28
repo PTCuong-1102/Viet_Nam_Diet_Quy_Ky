@@ -3,10 +3,10 @@
 > *Âm dương có luật, hung trạch có căn. Giữa phố thị hiện đại và những nếp nhà cũ kỹ, một truyền nhân trẻ phải học cách sống sót trước khi học cách hàng ma.*
 
 ![Thể loại](https://img.shields.io/badge/Th%E1%BB%83%20lo%E1%BA%A1i-Linh%20d%E1%BB%8B%20d%C3%A2n%20gian%20%C2%B7%20H%E1%BB%8Dc%20%C4%91%C6%B0%E1%BB%9Dng-8B0000?style=flat-square)
-![Tiến độ](https://img.shields.io/badge/Ti%E1%BA%BFn%20%C4%91%E1%BB%99-24%20ch%C6%B0%C6%A1ng-2C3E50?style=flat-square)
-![Số từ](https://img.shields.io/badge/T%E1%BB%95ng%20s%E1%BB%91%20t%E1%BB%AB-78.410%20t%E1%BB%AB-1F6F8B?style=flat-square)
+![Tiến độ](https://img.shields.io/badge/Ti%E1%BA%BFn%20%C4%91%E1%BB%99-27%20ch%C6%B0%C6%A1ng-2C3E50?style=flat-square)
+![Số từ](https://img.shields.io/badge/T%E1%BB%95ng%20s%E1%BB%91%20t%E1%BB%AB-93.983%20t%E1%BB%AB-1F6F8B?style=flat-square)
 ![Ngôi kể](https://img.shields.io/badge/Ng%C3%B4i%20k%E1%BB%83-Ng%C3%B4i%20th%E1%BB%A9%20ba%20h%E1%BA%A1n%20ch%E1%BA%BF-4A5568?style=flat-square)
-![Trạng thái](https://img.shields.io/badge/Tr%E1%BA%A1ng%20th%C3%A1i-%C4%90ang%20s%C3%A1ng%20t%C3%A1c%20%C2%B7%20Ho%C3%A0n%20th%C3%A0nh%20H%E1%BB%93i%202%20%2F%20Chu%E1%BA%A9n%20b%E1%BB%8B%20H%E1%BB%93i%203-2E7D32?style=flat-square)
+![Trạng thái](https://img.shields.io/badge/Tr%E1%BA%A1ng%20th%C3%A1i-%C4%90ang%20s%C3%A1ng%20t%C3%A1c%20%C2%B7%20Quy%E1%BB%83n%203%20%2F%20H%E1%BB%93i%203%20(Ch%2025%E2%80%9327)-2E7D32?style=flat-square)
 
 ---
 
@@ -20,10 +20,10 @@ Từ những tiệm quan tài, đường mòn qua thôn cách ly thời thuộc 
 | :--- | :--- |
 | **Tác giả** | `PTCuong-1102` |
 | **Thể loại** | Linh dị dân gian Việt Nam · Học đường · Đạo thuật / Phong thủy đô thị |
-| **Bối cảnh** | Quy Nhơn, Gia Lai, Đà Lạt, Đắk Lắk (Việt Nam hiện đại, đầu thập niên 2020) |
+| **Bối cảnh** | Quy Nhơn, Gia Lai, Đà Lạt, Đắk Lắk, Làng Đại học Thủ Đức (ĐHQG TP.HCM) (Việt Nam hiện đại, đầu thập niên 2020) |
 | **Ngôi kể** | Ngôi thứ ba hạn chế (điểm nhìn theo Phan Quốc Thiên) |
-| **Quy mô hiện tại** | 24 chương · **78.410 từ** |
-| **Hồi hiện tại** | Đang sáng tác · **Hoàn thành Hồi 2 / Chuẩn bị Hồi 3** |
+| **Quy mô hiện tại** | 27 chương · **93.983 từ** |
+| **Hồi hiện tại** | Đang sáng tác · **Quyển 3 / Hồi 3 (Phòng 404 & Bố Cục Ký Túc Xá)** |
 
 ---
 
@@ -33,15 +33,16 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 
 | Phần | Phạm vi | Số chương | Tổng số từ | Trạng thái |
 | :--- | :---: | :---: | :---: | :--- |
-| **Hồi 1: Căn Nhà Hung Trạch Chết Chóc** | Ch 1–9 | 9 | 40.127 | Đã có bản thảo |
+| **Hồi 1: Căn Nhà Hung Trạch Chết Chóc** | Ch 1–9 | 9 | 40.115 | Đã có bản thảo |
 | **Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị** | Ch 10–16 | 7 | 11.297 | Đã có bản thảo |
-| **Hồi 2: Khu Phòng Học Cũ** | Ch 17–24 | 8 | 26.986 | Hoàn thành |
-| **Tổng cộng** | **Ch 1–24** | **24** | **78.410** | **Chuẩn bị Hồi 3** |
+| **Hồi 2: Khu Phòng Học Cũ** | Ch 17–24 | 8 | 26.974 | Hoàn thành |
+| **Quyển 3 / Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá** | Ch 25–27 | 3 | 15.597 | Đang sáng tác |
+| **Tổng cộng** | **Ch 1–27** | **27** | **93.983** | **Đang viết Quyển 3 (Ch 28+)** |
 
 <details>
-<summary><strong>Xem danh sách chi tiết 24 chương (Bản thảo & Dàn ý)</strong></summary>
+<summary><strong>Xem danh sách chi tiết 27 chương (Bản thảo & Dàn ý)</strong></summary>
 
-### Hồi 1: Căn Nhà Hung Trạch Chết Chóc (40.127 từ)
+### Hồi 1: Căn Nhà Hung Trạch Chết Chóc (40.115 từ)
 
 | Chương | Tên chương | Số từ | Bản thảo | Dàn ý |
 | :---: | :--- | :---: | :---: | :---: |
@@ -50,9 +51,9 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | 3 | Chương 3: Căn Nhà Hung Trạch Chết Chóc (1) | 4.872 | [ch03_draft.md](02_drafts/ch03_draft.md) | [ch03_beats.md](01_outline/ch03_beats.md) |
 | 4 | Chương 4: Căn Nhà Hung Trạch Chết Chóc (2) | 3.629 | [ch04_draft.md](02_drafts/ch04_draft.md) | [ch04_beats.md](01_outline/ch04_beats.md) |
 | 5 | Chương 5: Căn Nhà Hung Trạch Chết Chóc (3) | 7.283 | [ch05_draft.md](02_drafts/ch05_draft.md) | [ch05_beats.md](01_outline/ch05_beats.md) |
-| 6 | Chương 6: Căn Nhà Hung Trạch Chết Chóc (4) | 6.661 | [ch06_draft.md](02_drafts/ch06_draft.md) | [ch06_beats.md](01_outline/ch06_beats.md) |
+| 6 | Chương 6: Căn Nhà Hung Trạch Chết Chóc (4) | 6.650 | [ch06_draft.md](02_drafts/ch06_draft.md) | [ch06_beats.md](01_outline/ch06_beats.md) |
 | 7 | Chương 7: Căn Nhà Hung Trạch Chết Chóc (5) | 4.592 | [ch07_draft.md](02_drafts/ch07_draft.md) | [ch07_beats.md](01_outline/ch07_beats.md) |
-| 8 | Chương 8: Căn Nhà Hung Trạch Chết Chóc (6) | 2.632 | [ch08_draft.md](02_drafts/ch08_draft.md) | [ch08_beats.md](01_outline/ch08_beats.md) |
+| 8 | Chương 8: Căn Nhà Hung Trạch Chết Chóc (6) | 2.631 | [ch08_draft.md](02_drafts/ch08_draft.md) | [ch08_beats.md](01_outline/ch08_beats.md) |
 | 9 | Chương 9: Căn Nhà Hung Trạch Chết Chóc (7) | 4.120 | [ch09_draft.md](02_drafts/ch09_draft.md) | [ch09_beats.md](01_outline/ch09_beats.md) |
 
 ### Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị (11.297 từ)
@@ -67,7 +68,7 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | 15 | Chương 15: Lịch Sử Đen Tối (2) | 2.484 | [ch15_draft.md](02_drafts/ch15_draft.md) | [ch15_beats.md](01_outline/ch15_beats.md) |
 | 16 | Chương 16: Lối thoát | 1.081 | [ch16_draft.md](02_drafts/ch16_draft.md) | [ch16_beats.md](01_outline/ch16_beats.md) |
 
-### Hồi 2: Khu Phòng Học Cũ (26.986 từ)
+### Hồi 2: Khu Phòng Học Cũ (26.974 từ)
 
 | Chương | Tên chương | Số từ | Bản thảo | Dàn ý |
 | :---: | :--- | :---: | :---: | :---: |
@@ -75,10 +76,18 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | 18 | Chương 18: Xác Chết Lửng Lơ Dưới Ánh Trăng Chết Chóc | 1.211 | [ch18_draft.md](02_drafts/ch18_draft.md) | [ch18_beats.md](01_outline/ch18_beats.md) |
 | 19 | Chương 19: Tử Thần Gõ Cửa | 1.347 | [ch19_draft.md](02_drafts/ch19_draft.md) | [ch19_beats.md](01_outline/ch19_beats.md) |
 | 20 | Chương 20: Dấu Vết Trên Lầu Bốn | 4.260 | [ch20_draft.md](02_drafts/ch20_draft.md) | [ch20_beats.md](01_outline/ch20_beats.md) |
-| 21 | Chương 21: Tịnh Sát Xuất Vỏ | 4.392 | [ch21_draft.md](02_drafts/ch21_draft.md) | [ch21_beats.md](01_outline/ch21_beats.md) |
+| 21 | Chương 21: Tịnh Sát Xuất Vỏ | 4.380 | [ch21_draft.md](02_drafts/ch21_draft.md) | [ch21_beats.md](01_outline/ch21_beats.md) |
 | 22 | Chương 22: Di Vật Dưới Miệng Giếng | 4.845 | [ch22_draft.md](02_drafts/ch22_draft.md) | [ch22_beats.md](01_outline/ch22_beats.md) |
 | 23 | Chương 23: Đêm Phá Trận Giếng Cổ | 4.869 | [ch23_draft.md](02_drafts/ch23_draft.md) | [ch23_beats.md](01_outline/ch23_beats.md) |
 | 24 | Chương 24: Ấn Ký Phong Bì Đen | 4.927 | [ch24_draft.md](02_drafts/ch24_draft.md) | [ch24_beats.md](01_outline/ch24_beats.md) |
+
+### Quyển 3 / Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá (15.597 từ)
+
+| Chương | Tên chương | Số từ | Bản thảo | Dàn ý |
+| :---: | :--- | :---: | :---: | :---: |
+| 25 | Chương 25: Cổng Làng Đại Học & Đêm Rằm Phòng 404 | 4.890 | [ch25_draft.md](02_drafts/ch25_draft.md) | [ch25_beats.md](01_outline/ch25_beats.md) |
+| 26 | Chương 26: Chuỗi Trùng Hợp Ở Dãy Nhà A | 5.277 | [ch26_draft.md](02_drafts/ch26_draft.md) | [ch26_beats.md](01_outline/ch26_beats.md) |
+| 27 | Chương 27: Bố Cục Chệch Trục | 5.430 | [ch27_draft.md](02_drafts/ch27_draft.md) | [ch27_beats.md](01_outline/ch27_beats.md) |
 
 </details>
 
@@ -96,12 +105,15 @@ Dự án được tổ chức theo mô hình tách lớp dữ liệu nhằm bả
 │   ├── style_guide.md         # Chuẩn ngôi kể, giọng văn, từ vựng & chính tả
 │   └── world_bible.md         # Địa danh, truyền thừa, hệ thống sức mạnh & phù chú
 ├── 01_outline/                # Dàn ý vĩ mô (master_plot.md) & beats chi tiết từng chương
-├── 02_drafts/                 # Bản thảo Markdown chính thức (ch01_draft.md – ch24_draft.md)
+├── 02_drafts/                 # Bản thảo Markdown chính thức (ch01_draft.md – ch27_draft.md)
 ├── 03_memory/                 # Trí nhớ ngắn hạn (chapter_context.md, story_summary.md)
 ├── 04_research/               # Tư liệu nghiên cứu kiểm chứng phục vụ xây dựng thế giới
 │   ├── README.md
+│   ├── lang_dai_hoc_va_cau_co_ram_thang_7.md
 │   └── thuy_huyet_gieng_co_va_am_duong.md
-└── _archive/                  # Lưu trữ bản gốc .docx lịch sử (không dùng để biên tập trực tiếp)
+├── _archive/                  # Lưu trữ bản gốc .docx lịch sử (không dùng để biên tập trực tiếp)
+├── .gitattributes             # Chuẩn hóa kết thúc dòng LF cho toàn kho lưu trữ
+└── AGENTS.md                  # Cấu hình quy tắc dự án & 6 phòng ban sáng tác
 ```
 
 - **Single Source of Truth ([`00_bible/`](00_bible/)):** Mọi quy luật tâm linh, pháp khí, lai lịch nhân vật và chuẩn hành văn đều được quản lý tập trung tại một nơi duy nhất để tránh mâu thuẫn giữa các chương.
@@ -151,6 +163,7 @@ Tài liệu tham chiếu đầy đủ:
 - Hồ sơ & trạng thái nhân vật: [`00_bible/characters.md`](00_bible/characters.md)
 - Dàn ý tổng thể: [`01_outline/master_plot.md`](01_outline/master_plot.md)
 - Chuyên đề nghiên cứu Hồi 2: [`04_research/thuy_huyet_gieng_co_va_am_duong.md`](04_research/thuy_huyet_gieng_co_va_am_duong.md)
+- Chuyên đề nghiên cứu Quyển 3: [`04_research/lang_dai_hoc_va_cau_co_ram_thang_7.md`](04_research/lang_dai_hoc_va_cau_co_ram_thang_7.md)
 
 ---
 

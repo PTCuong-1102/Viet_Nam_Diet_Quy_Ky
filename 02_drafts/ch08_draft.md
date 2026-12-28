@@ -2,7 +2,7 @@
 chapter: 8
 arc: "Hồi 1: Căn Nhà Hung Trạch Chết Chóc"
 source_docx: "_archive/original_docx/Căn Nhà Hung Trạch Chết Chóc/Chương 8_ Căn Nhà Hung Trạch Chết Chóc (6).docx"
-word_count: 2632
+word_count: 2631
 status: draft_imported
 ---
 
@@ -12,7 +12,7 @@ Khi mà mọi người chuẩn bị đi xuống cầu thang thì đột nhiên c
 
 - Lâm Hoàng! Lâm Hoàng đâu rồi?
 
-Nghe thấy mọi người kêu như vậy, Thiên vội vàng đảo mắt ra bốn phía xung quanh để tìm kiếm Lâm Hoàng, quả nhiên không hề nhìn thấy hắn đâu cả. Đến lúc này thì tất cả mọi người đều nhốn nháo tỏ ra sợ hãi, gọi to tên Lâm Hoàng nhưng căn bản vẫn không có tiếng đáp trả lại. Lúc này Thiên bất giác quay sang nhìn về phía Kiều Phương, khuôn mặt cô biểu hiện ra rất nôn nóng và lo lắng, chẳng lẽ cô còn tình cảm với hắn ta hay sao? Lúc này nói thật Thiên không hề thấy lo lắng cho tên Lâm Hoàng ấy mà lo cho chuyện tình cảm của mình hơn, nếu như cô còn thích cái tên ấy thì cậu sao mà có cơ hội chứ. Kiều Phương vẫn liên tục gọi to:
+Nghe thấy mọi người kêu như vậy, Thiên vội vàng đảo mắt ra bốn phía xung quanh để tìm kiếm Lâm Hoàng, quả nhiên không hề nhìn thấy hắn đâu cả. Đến lúc này thì tất cả mọi người đều nhốn nháo tỏ ra sợ hãi, gọi to tên Lâm Hoàng nhưng căn bản vẫn không có tiếng đáp trả lại. Lúc này Thiên bất giác quay sang nhìn về phía Kiều Phương, khuôn mặt cô biểu hiện ra rất nôn nóng và lo lắng, chẳng lẽ cô còn tình cảm với hắn hay sao? Lúc này nói thật Thiên không hề thấy lo lắng cho tên Lâm Hoàng ấy mà lo cho chuyện tình cảm của mình hơn, nếu như cô còn thích cái tên ấy thì cậu sao mà có cơ hội chứ. Kiều Phương vẫn liên tục gọi to:
 
 - Lâm Hoàng! Lâm Hoàng ơi! Cậu ở đâu đừng có hù dọa bọn tớ.
 

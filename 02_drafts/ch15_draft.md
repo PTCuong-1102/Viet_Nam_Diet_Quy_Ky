@@ -54,7 +54,7 @@ Thiên ngạc nhiên, tỏ vẻ mặt không quá tin tưởng. Việc này cũn
 
 Thấy Thiên không tin, Bảo Mập liền không nói nhiều mà cầm luôn cuốn nhật ký và đọc lên:
 
-"Ngày 21 tháng 4 năm 1940, tôi được cao tầng của giáo phái bên trong quân ngũ giao nhiệm vụ tới nơi này bắt đầu chuyền đạo trong bí mật, hiện nay tình hình chiến sự vô cùng khẩn cấp, không được để lộ ra một chút phong phanh vì rất dễ dàng gây ra náo loạn dẫn đến sự xuất thủ của bọn giáo đình."
+"Ngày 21 tháng 4 năm 1940, tôi được cao tầng của giáo phái bên trong quân ngũ giao nhiệm vụ tới nơi này bắt đầu truyền đạo trong bí mật, hiện nay tình hình chiến sự vô cùng khẩn cấp, không được để lộ ra một chút phong phanh vì rất dễ dàng gây ra náo loạn dẫn đến sự xuất thủ của bọn giáo đình."
 
 "Ngày 01 tháng 05 năm 1940, tôi vừa nhận được một mệnh lệnh vô cùng quan trọng từ giáo phái. Họ ra lệnh muốn thí nghiệm triệu hồi ngài lên để thêm sức đối kháng với quân kháng chiến, tôi rất hưng phấn khi chính mình là một trong những thành viên chỉ huy của nhiệm vụ lần này."
 

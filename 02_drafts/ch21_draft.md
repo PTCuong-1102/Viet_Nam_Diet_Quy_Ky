@@ -1,7 +1,7 @@
 ---
 chapter: 21
 arc: "Hồi 2: Khu Phòng Học Cũ"
-word_count: 4392
+word_count: 4380
 status: draft
 ---
 CHƯƠNG 21: Tịnh Sát Xuất Vỏ
@@ -26,7 +26,7 @@ Thiên ngẩng phắt lên tầng hai.
 
 Không còn thời gian gọi người lớn. Thiên siết chặt dây bọc đoản kiếm và dây quàng vỏ Tịnh Sát đao, bám đỉnh song sắt cổng rào rồi đạp mạnh vào gờ tường bê tông bên cạnh. Những năm dậy từ bốn rưỡi sáng chạy bộ và luyện võ phát huy tác dụng ngay lúc này: cậu bám trụ cột đèn, đu người rướn mạnh lên, hai tay chụp chắc thanh lan can sắt tầng hai rồi kéo cả thân người lên ngang tầm kính.
 
-Vừa nhô đầu qua mép lan can, hơi thở trong cổ họng Thiên lập tức đông cứng.
+Vừa nhô đầu qua mép lan can, hơi thở trong cổ họng Thiên chợt đông cứng.
 
 Qua lớp kính mờ hơi nước, căn phòng ngủ của Bảo Mập hiện ra lờ mờ dưới ánh đèn vàng. Lá hộ thân phù Thiên đưa bạn tuần trước đã bị vo nhàu vứt dưới sàn. Bảo Mập đứng sát khung cửa, mắt mở trừng trừng đờ đẫn như mộng du, khuôn mặt trắng bệch vô hồn. Hai bàn tay run rẩy của cậu bạn đang đưa chậm rãi lên chốt sắt cửa kính ban công, đầu ngón tay chỉ còn cách cái gạt khóa chưa đầy một tấc.
 
@@ -60,11 +60,11 @@ Cậu móc chặt cổ tay trái vào thanh ngang lan can làm điểm tựa, ta
 
 *Xèo!*
 
-Mũi gỗ đào chí dương chém trúng sợi nước đen phát ra tiếng rít như sắt nung nhúng vào ao lạnh. Khói trắng tanh nồng bốc lên, dây nước đứt phựt, lực kéo lập tức lỏng ra. Nhưng lớp tử thủy dưới sàn chẳng hề rút đi mà lập tức sôi cuộn lại, bò trườn lên ống quần cậu như hàng chục con đỉa đen. Chém suông bằng gỗ đào không chặn nổi mạch tử thủy đang được oán linh rót âm khí liên tục!
+Mũi gỗ đào chí dương chém trúng sợi nước đen phát ra tiếng rít như sắt nung nhúng vào ao lạnh. Khói trắng tanh nồng bốc lên, dây nước đứt phựt, lực kéo lỏng hẳn ra. Nhưng lớp tử thủy dưới sàn chẳng hề rút đi mà lại sôi cuộn lên, bò trườn lên ống quần cậu như hàng chục con đỉa đen. Chém suông bằng gỗ đào không chặn nổi mạch tử thủy đang được oán linh rót âm khí liên tục!
 
 Đúng lúc đó, sau tấm kính vang lên tiếng *cạch* sắc lạnh.
 
-Bàn tay đờ đẫn của Bảo Mập vừa gạt bung chốt cửa kính ban công. Cánh cửa kính hé mở một khe hở chừng hai đốt tay, luồng hơi nước tanh nồng lập tức ùa tràn vào phòng ngủ.
+Bàn tay đờ đẫn của Bảo Mập vừa gạt bung chốt cửa kính ban công. Cánh cửa kính hé mở một khe hở chừng hai đốt tay, luồng hơi nước tanh nồng ùa tràn ngay vào phòng ngủ.
 
 Thiên nghiến chặt hàm, tay trái thò vào túi áo khoác rút ra lá Trấn Âm Phù thứ nhất ông nội vẽ bằng chu sa tươi — trong túi chỉ còn lại hai lá dự phòng — kẹp giữa hai ngón tay niệm gọn khẩu quyết:
 
@@ -91,7 +91,7 @@ Thiên quét mắt một vòng, sống lưng lạnh toát. Trong gương bàn h�
 
 “Đứng sát góc tường, đừng nhìn vô gương!” Thiên quát lớn, chắn trước mặt bạn.
 
-Mặt kính tủ trên đầu Bảo Mập khẽ gợn sóng, một bàn tay trắng bệch lờ mờ thò ra. Thiên vung đoản kiếm gỗ đào chém mạnh tới nhưng mũi kiếm chỉ đập đánh *cốp* vào mặt kính cứng ngắc. Bóng ma lập tức tan biến, nhường chỗ cho tiếng cười rúc rích như nước sục trong cổ họng người chết đuối vang lên từ tấm gương sau lưng cậu.
+Mặt kính tủ trên đầu Bảo Mập khẽ gợn sóng, một bàn tay trắng bệch lờ mờ thò ra. Thiên vung đoản kiếm gỗ đào chém mạnh tới nhưng mũi kiếm chỉ đập đánh *cốp* vào mặt kính cứng ngắc. Bóng ma tan biến ngay, nhường chỗ cho tiếng cười rúc rích như nước sục trong cổ họng người chết đuối vang lên từ tấm gương sau lưng cậu.
 
 Mắt thường không thể phân biệt thật giả trong mê trận gương kính này.
 
@@ -99,7 +99,7 @@ Thiên cắn răng, lùi nửa bước sát bàn học, rút trong túi áo kho�
 
 “Thiên nhãn khai minh…”
 
-Cơn cay buốt xộc thẳng lên hốc mắt và sống mũi dữ dội hơn cả buổi trưa, thái dương giật nhói, nguyên khí trong ngực hụt đi một nhịp rõ rệt khiến vai cậu chao đảo. Song ngay khi mở mắt, tầng sương xám lạnh của Âm dương nhãn lập tức xuyên thủng mọi ảo ảnh trên gương kính.
+Cơn cay buốt xộc thẳng lên hốc mắt và sống mũi dữ dội hơn cả buổi trưa, thái dương giật nhói, nguyên khí trong ngực hụt đi một nhịp rõ rệt khiến vai cậu chao đảo. Song ngay khi mở mắt, tầng sương xám lạnh của Âm dương nhãn liền xuyên thủng mọi ảo ảnh trên gương kính.
 
 Toàn bộ những cái bóng trong gương bàn học, tủ kính và cửa sổ đều chỉ là khói âm khí mỏng dẫn dụ ánh nhìn!
 
@@ -121,7 +121,7 @@ Thiên gầm lên, tay trái rút lá Phá Sát Phù thứ nhất (chỉ còn l�
 
 Lá Phá Sát Phù bùng cháy thành quầng lửa đỏ rực màu chu sa, nổ *bùng* ngay sát sườn oán linh, xé rách một góc tà áo trắng vấy đỏ và tỏa ra mùi bùn cháy khét lẹt. Thế nhưng luồng huyết sát tích tụ hơn hai mươi năm dưới thủy huyệt đặc quánh vượt xa dự tính của cậu. Cú đánh chỉ khiến thân hình nó rung lắc nhẹ, không hề ép được hai cánh tay kia buông cổ Bảo Mập ra.
 
-Vệt nứt đỏ tươi trên khuôn mặt vô diện ngoác rộng, rít lên chói tai. Một đợt sóng âm khí cuồng bạo lập tức dội ngược ra bốn phía, đánh thẳng vào ngực Thiên.
+Vệt nứt đỏ tươi trên khuôn mặt vô diện ngoác rộng, rít lên chói tai. Một đợt sóng âm khí cuồng bạo dội ngược ra bốn phía, đánh thẳng vào ngực Thiên.
 
 *Rầm!*
 
@@ -149,7 +149,7 @@ Thiên dùng tay phải rút thẳng lưỡi đao ra khỏi vỏ.
 
 Thanh đao chỉ nhỉnh hơn dao găm cỡ lớn một chút, đúc từ thứ hợp kim sáng lạnh như bạc không một vết rỉ suốt ngàn năm; trên thân khắc hoa văn cổ tinh xảo và một chữ *“Sát”* sâu hoắm. Ngay khoảnh khắc chữ *“Sát”* thoát khỏi vỏ *“Tịnh”*, một luồng hàn khí sắc lạnh ngàn năm tức khắc tràn ngập cả căn phòng. Mùi bùn giếng tanh nồng bị ép dạt hẳn ra ngoài trong chớp mắt, lớp sương trên gương bàn học và tủ kính đồng loạt đông lạnh nứt rạn kêu *tách tách*. Bóng ma trên trần nhà rít lên đầy cảnh giác, bản năng âm vật lập tức nhận ra thứ đại sát vật trước mặt.
 
-Song cái giá cho người cầm non tu vi cũng ập xuống ngay lập tức.
+Song cái giá cho người cầm non tu vi cũng ập xuống tức thì.
 
 Vừa nắm trần cán đao, sát khí cuồng bạo từ chữ *“Sát”* liền phản xung ngược lên cổ tay phải Thiên. Bàn tay cậu tê buốt như bóp chặt khối sắt ngâm băng, gân xanh trên mu bàn tay nổi hằn cứng đờ. Thanh đao như con thú cổ đại vừa tỉnh giấc, hút rút ngược dương khí trong lồng ngực cậu từng đợt dữ dội khiến đầu óc quay cuồng, tai ù đặc, trước mắt tối sầm từng mảng.
 
@@ -159,7 +159,7 @@ Thiên cắn rách đầu lưỡi lấy cơn đau kéo tỉnh thần trí, đạ
 
 Một dải thanh quang sắc lạnh xẹt qua khoảng không tối mịt.
 
-Lưỡi Tịnh Sát đao lướt qua đâu, tầng âm khí đặc quánh rẽ phăng tới đó không chút cản trở — chém đứt phăng đôi cánh tay bầm tím đang siết cổ Bảo Mập. Hai khúc tay oán khí vừa rời thân lập tức bốc khói đen tan rữa. Dư lực sát khí theo mũi đao quét thẳng lên trần nhà, bổ sượt ngực bóng ma vô diện, hất văng thân hình ướt nhẹp của nó xuyên ngược ra ban công.
+Lưỡi Tịnh Sát đao lướt qua đâu, tầng âm khí đặc quánh rẽ phăng tới đó không chút cản trở — chém đứt phăng đôi cánh tay bầm tím đang siết cổ Bảo Mập. Hai khúc tay oán khí vừa rời thân liền bốc khói đen tan rữa. Dư lực sát khí theo mũi đao quét thẳng lên trần nhà, bổ sượt ngực bóng ma vô diện, hất văng thân hình ướt nhẹp của nó xuyên ngược ra ban công.
 
 *Xoảng!*
 
@@ -203,7 +203,7 @@ Bảo Mập mặt xám ngoét: “Nhưng chiều nay mày bảo ông nội mày 
 
 “Tao tạm kìm nó trước đã.”
 
-Thiên dùng tay trái rút trong túi áo khoác lá Trấn Âm Phù thứ hai — sau lá này, tài nguyên dự phòng của cậu chỉ còn đúng một lá Trấn Âm Phù, một lá Phá Sát Phù và bốn lá phù khai nhãn. Cậu áp thẳng mặt chữ chu sa đè lên dấu bàn tay năm ngón trên cổ chân Bảo Mập, niệm khẽ câu chú rồi lấy cuộn băng gạc y tế trong hộp thuốc quấn chặt giữ cố định. Hơi ấm nhẹ mùi chu sa tỏa ra lập tức át bớt cơn nhói lạnh chạy dọc ống đồng, giúp Bảo Mập thở phào được đôi chút.
+Thiên dùng tay trái rút trong túi áo khoác lá Trấn Âm Phù thứ hai — sau lá này, tài nguyên dự phòng của cậu chỉ còn đúng một lá Trấn Âm Phù, một lá Phá Sát Phù và bốn lá phù khai nhãn. Cậu áp thẳng mặt chữ chu sa đè lên dấu bàn tay năm ngón trên cổ chân Bảo Mập, niệm khẽ câu chú rồi lấy cuộn băng gạc y tế trong hộp thuốc quấn chặt giữ cố định. Hơi ấm nhẹ mùi chu sa tỏa ra át đi ngay cơn nhói lạnh chạy dọc ống đồng, giúp Bảo Mập thở phào được đôi chút.
 
 Xong xuôi, Thiên tựa lưng cạnh bàn học, trong đầu vẫn vang mãi bốn chữ cuối cùng con quỷ rít lên trước lúc hóa khói rút về trường:
 
@@ -217,7 +217,7 @@ Hai đứa thức trắng chờ đến sáng. Chừng hơn sáu giờ rưỡi, k
 
 Đúng lúc đó, điện thoại của cả hai đặt trên bàn học đồng loạt sáng bừng, rung lên dồn dập vì hàng chục tin nhắn đổ về từ nhóm chat lớp 12 trước giờ vào tiết một.
 
-Thiên cầm máy mở lên đọc, đôi mày lập tức nhíu chặt.
+Thiên cầm máy mở lên đọc, đôi mày nhíu chặt lại.
 
 Cả nhóm lớp đang xôn xao vì tin tức từ rạng sáng: một tên đàn em thân cận trong nhóm Lâm Hoàng tối qua vừa phải đưa đi cấp cứu tại bệnh viện tỉnh trong tình trạng hoảng loạn tột độ, sốt lạnh run bần bật và liên tục gào thét rằng có bóng áo đỏ không mặt tới đòi trả lại món đồ cũ cả đám lấy ở giếng cổ sau trường. Kéo xuống dưới, tin nhắn từ lớp trưởng còn nối tiếp: gia đình Lâm Hoàng vừa gọi báo thầy chủ nhiệm xin cho hắn nghỉ học, còn điện thoại của Lâm Hoàng thì tắt máy biệt tích hoàn toàn từ khuya.
 
