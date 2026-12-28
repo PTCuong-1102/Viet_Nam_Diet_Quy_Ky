@@ -5,12 +5,12 @@
 ---
 
 ## 1. Ngôi kể (POV) — **QUAN TRỌNG**
-- **Chuẩn chính của toàn truyện (Ch 1–19+):** **Ngôi thứ ba hạn chế điểm nhìn theo Phan Quốc Thiên**.
-  - **Nhân vật chính:** Dùng **`Thiên`** hoặc **`cậu`** (hạn chế lặp `Quốc Thiên`; **TUYỆT ĐỐI KHÔNG** dùng `anh ta` / `anh ấy` kiểu dịch thô).
+- **Chuẩn chính của toàn truyện (Ch 1–27+):** **Ngôi thứ ba hạn chế điểm nhìn theo Phan Quốc Thiên**.
+  - **Nhân vật chính:** Dùng **`Thiên`** hoặc **`cậu`** (hạn chế lặp `Quốc Thiên`; **TUYỆT ĐỐI KHÔNG** dùng `anh ta` / `anh ấy` / `cậu ta` kiểu dịch thô; **KHÔNG sót đại từ `tôi`** ngoài lời thoại trực tiếp).
   - **Kiều Phương:** Dùng **`Kiều Phương`**, **`Phương`**, **`cô`**, **`cô bạn`** (**TUYỆT ĐỐI KHÔNG** dùng `cô ta`).
-  - **Bảo Mập:** Dùng **`Bảo Mập`**, **`Bảo`**, **`cậu bạn`**, **`hắn`** (sắc thái thân mật).
+  - **Bảo Mập:** Dùng **`Bảo Mập`**, **`Bảo`**, **`cậu bạn`**, **`hắn`** (sắc thái thân mật; **TUYỆT ĐỐI KHÔNG** dùng `hắn ta`).
   - **Lời thoại trực tiếp (`"..."` / `- ...`):** Giữ nguyên cách xưng hô tự nhiên giữa các nhân vật (`tao – mày`, `tớ – cậu`, `cháu – ông`).
-  - Giọng tự sự vẫn giữ nét đời thường, chân thực, pha chút hài hước tự trào của học sinh cấp 3; loại bỏ hoàn toàn các cụm mô tả sáo rỗng kiểu AI (*"ngột ngạt như dây đàn sắp đứt"*, *"như một con rắn độc đang cuộn tròn"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*).
+  - Giọng tự sự vẫn giữ nét đời thường, chân thực, pha chút hài hước tự trào của học sinh cấp 3 / tân sinh viên; loại bỏ hoàn toàn các cụm mô tả sáo rỗng kiểu AI (*"ngột ngạt như dây đàn sắp đứt"*, *"dây thần kinh căng như sắp đứt"*, *"như một con rắn độc đang cuộn tròn"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*).
 
 ---
 
@@ -41,10 +41,11 @@
 - Thuật ngữ âm dương, phong thủy chính xác và nhất quán: *âm khí, sát khí, dương hỏa, chính khí, sinh hồn, hoành tử quỷ, Hồng Y Quỷ, hung trạch, dưỡng long địa, trấn trạch, tế luyện, khai quang, phù chú, chu sa*.
 - Hành động ngắn, dứt khoát trong cảnh chiến đấu/chạy trốn.
 
-### Cấm / Hạn chế (đặc biệt tránh kiểu AI ở Ch 18–19)
-- Tránh lặp lại quá dày các cụm sáo rỗng:
-  - *"tim đập thình thịch"*, *"sợ đến hồn siêu phách tán"*, *"mặt cắt không còn giọt máu"*, *"không khí nặng nề, u ám, ngột ngạt như dây đàn sắp đứt"*, *"ánh trăng lạnh lẽo như đang chế giễu"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*.
-- Tránh lặp từ *"vô cùng"*, *"rất"*, *"đột nhiên"*, *"thực sự"* nhiều lần trong cùng một đoạn.
+### Cấm / Hạn chế (bài học biên tập rút ra từ Ch 18–26)
+- Tránh lặp lại quá dày các cụm sáo rỗng / cận AI slop:
+  - *"tim đập thình thịch"*, *"sợ đến hồn siêu phách tán"*, *"mặt cắt không còn giọt máu"*, ***"mặt cắt không còn sắc hồng"***, *"không khí nặng nề, u ám, ngột ngạt như dây đàn sắp đứt"*, ***"dây thần kinh căng như sắp đứt"***, *"ánh trăng lạnh lẽo như đang chế giễu"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*.
+- Tránh lặp từ yếu / từ nối sáo (phát hiện dày ở Ch 25–26): ***"đột ngột"***, ***"lập tức"***, ***"rõ mồn một"***, *"vô cùng"*, *"rất"*, *"đột nhiên"*, *"thực sự"* nhiều lần trong cùng một chương/đoạn.
+- **Cấm dùng từ `y tá` ngoài hồi ức bệnh xá Đắk Lắk (Ch 10–16)** để tránh gợi nhầm liên tưởng tới *Nữ Y Tá Quỷ* (ở Quyển 3 dùng đúng *nhân viên cấp cứu / bác sĩ / điều dưỡng*).
 - Tránh chèn các câu giải thích như copy từ Wikipedia (ví dụ: lịch sử Pentagram ở Ch 15 nên được cô đọng thành đối thoại/ghi chú ngắn).
 - Tránh tiếng Anh/slang lệch tông trong cảnh kinh dị căng thẳng (trừ khi đúng khẩu khí tự nhiên của Bảo Mập/học sinh gen Z).
 
@@ -57,8 +58,9 @@
 | `răng dạy` | `răn dạy` |
 | `nhỏm` / `nhẻ` / `hoản` | `nhỏm` -> `nhõm`, `hoản` -> `hoảng` |
 | `Ngũ Hành Dưỡng Hồn Quang` | `Ngũ Hành Dưỡng Hồn Quan` (Quan = quan tài) |
-| `Trấn Thủy Phù` *(sai ngữ cảnh ma quỷ)* | **`Trấn Âm Phù`** (鎮陰符 — trấn âm khí/tử thủy tụ âm/dấu ấn âm sát) hoặc **`Trấn Quỷ Phù`** (鎮鬼符 — trấn trực tiếp quỷ hồn). Tránh viết nhầm `Chấn` (震) thay vì `Trấn` (鎮). |
+| `Trấn Thủy Phù` *(sai ngữ cảnh ma quỷ)* | **`Trấn Âm Phù`** (鎮陰符 — trấn âm khí/tử thủy tụ âm/dấu ấn âm sát) hoặc **`Trấn Quỷ Phù`** (鎮鬼符 — trấn trực tiếp quỷ hồn). Tránh viết nhầm `Chấn` (震) thay vì `Trấn` (鎮) (ví dụ không viết `Chấn Âm`). |
 | `phù phản phím` | `phù phản phệ` (符反噬 — linh lực phù bị sát khí đánh sụp từ bên trong) |
+| `y tá` *(ngoài hồi ức Đắk Lắk)* | Chỉ dùng cho **hồi ức bệnh xá Đắk Lắk (Ch 10–16)**; các hồi khác gọi đúng *nhân viên cấp cứu / bác sĩ / điều dưỡng*. |
 | `trờ nên` | `trở nên` |
 | `sản khoái` | `sảng khoái` |
 | `chuyền đạo` | `truyền đạo` |
