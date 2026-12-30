@@ -1,6 +1,6 @@
 # Master Plot — Việt Nam Diệt Quỷ Ký
 
-> Dàn ý vĩ mô toàn truyện, cấu trúc các Hồi (Arc) đã có (tính đến hết **Chương 27 — tổng 93.983 từ nội dung**) và các nút thắt/gài cắm (setups) chưa được giải gỡ.
+> Dàn ý vĩ mô toàn truyện, cấu trúc các Hồi (Arc) đã có (tính đến hết **Chương 27 — tổng 103.932 từ nội dung**) và các nút thắt/gài cắm (setups) chưa được giải gỡ.
 
 ---
 
@@ -11,16 +11,16 @@
 
 ## 2. Cấu trúc các Hồi (Arcs)
 
-### Hồi 1: Mở đầu & Căn Nhà Hung Trạch Chết Chóc (Ch 1–9) — *40.115 từ — ĐÃ CÓ BẢN THẢO*
+### Hồi 1: Mở đầu & Căn Nhà Hung Trạch Chết Chóc (Ch 1–9) — *38.069 từ — ĐÃ BIÊN TẬP*
 - **Ch 1 (Mở Đầu):** Giới thiệu Phan Quốc Thiên (17 tuổi, sống cùng ông nội ở Quy Nhơn), lai lịch họ Phan – Tứ Đại Đạo Sĩ thời vua Đinh Tiên Hoàng – *Phong Linh Đạo Thư* – phái Thất Sơn. Thiên nửa tin nửa ngờ cho đến biến cố năm 13 tuổi.
 - **Ch 2 (Thôn "Quỷ"):** Hè lớp 7 ở Gia Lai, Thiên đi giao vàng mã khuya cho ông Năm Bưởi, trái lời ông đi đường mòn qua Thôn "Quỷ" (thôn cách ly bệnh phong thời Pháp). Suýt cõng bia mộ/quỷ vào nhà, được sư đệ ông nội cứu và mở màn niềm tin tâm linh.
 - **Ch 3–9 (Căn Nhà Hung Trạch Chết Chóc 1–7):** Cuối lớp 11, cả lớp đi Đà Lạt. Thiên gặp **Bảo khố Thất Sơn** ở chợ đêm, nhận *Tịnh Sát đao* và *Ngũ Hành Dưỡng Hồn Quan*. Cả lớp lên làng quê ngoại Kiều Phương (*Dưỡng Long Địa*), cắm trại tại căn nhà bỏ hoang trên đồi chè. Thiên nhìn ra đại kỵ phong thủy nhưng cô giáo cố chấp; đêm đó 3 học sinh (Thanh Thành, Cao Tiến, Kim Ngân) treo cổ chết, cả lớp bị "quỷ khiêng người" lên lầu 2; cô giáo bị vong bác Vinh nhập tự vả/xé miệng; Lâm Hoàng bị trúng tà ăn chính phân mình. Về Quy Nhơn, ông nội đưa Thiên quay lại, chỉ ra đại cục **Bạch Hổ há miệng** và 2 sinh hồn bị giữ (Huyền Tâm, Bạch Ngọc — sau đó chết tại nhà). Kết Hồi: Thiên trở thành bạn trai Kiều Phương, quyết tâm học sâu hơn đạo thuật hàng ma.
 
-### Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị (Ch 10–16) — *11.297 từ — ĐÃ CÓ BẢN THẢO*
+### Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị (Ch 10–16) — *18.758 từ — ĐÃ BIÊN TẬP*
 - **Mốc thời gian hiện tại (mở đầu Ch 10):** Đầu năm lớp 12, **Bảo Mập** chuyển vào lớp Thiên, hai người nhận ra nhau. Hồi ức quay lại hè năm lớp 9 ở Đắk Lắk.
 - **Ch 10–16 (Hồi ức Đắk Lắk):** Thiên đi dạo gặp bệnh xá thời Pháp xây trên Mộ Huyệt, lặp lại con số **13**. Leo vào trong gặp **Nữ Y Tá Quỷ** (Hồng Y Quỷ, vô diện, guốc/giày đỏ, dao giải phẫu). Cứu Bảo Mập khỏi tủ thuốc đè trong phòng cấp cứu tầng trệt. Phát hiện công tắc biểu tượng **Baphomet/Satan** dưới sàn -> mật thất tà giáo thời Thế chiến II. Bảo Mập dịch nhật ký tiếng Pháp (1940–1942): tà giáo triệu hồi "ngài" để chống quân kháng chiến. Thiên lấy **dao găm Tây Âu hình rắn**. Hai đứa thoát qua lối bí mật sau kệ sách. Về khách sạn, ông nội thu/xem dao rồi trả lại, dặn *"sau này có thể cháu sẽ cần"* và âm thầm đi xử lý phần còn lại.
 
-### Hồi 2: Khu Phòng Học Cũ (Ch 17–24) — *26.974 từ — ĐÃ HOÀN THÀNH BẢN THẢO*
+### Hồi 2: Khu Phòng Học Cũ (Ch 17–24) — *31.508 từ — ĐÃ HOÀN THÀNH BẢN THẢO*
 - **Ch 17 (Lời đồn):** Thiên – Kiều Phương – Bảo Mập nghe tin đồn về bóng trắng và cặp đôi lớp 12D trốn học bổ túc hẹn hò ở Khu Phòng Học Cũ, ngất xỉu và hét *"quỷ áo đỏ"*.
 - **Ch 18 (Xác Chết Lửng Lơ Dưới Ánh Trăng Chết Chóc):** Tối học bổ túc ở tầng 3 nhìn xuống khu phòng học cũ có giếng cổ. Cả lớp nghe tiếng hét -> phát hiện xác treo cổ của cặp đôi **Nguyễn An & Hà Minh** trên gốc cây cổ thụ, mặt trắng bệch, cười rách mang tai.
 - **Ch 19 (Tử Thần Gõ Cửa):** Cảnh sát kết luận tự sát (dù mặc đồ trắng, không thư tuyệt mệnh). Tin đồn lan rộng (có nữ sinh thấy bóng *ma vô diện* mặc đồ trắng, thoáng màu đỏ gần góc cầu thang). Đúng **7 ngày sau**, giữa giờ ra chơi, một học sinh **rơi từ lầu 4** xuống đất tử vong đầy máu me.
@@ -40,6 +40,22 @@
   - **Ch 28 (Đột nhập tầng 4 KTX Khu A):** Thiên & Bảo Mập tìm cách vượt hàng rào/lối khuất kiểm tra **Phòng 404** và **căn phòng kho không số cuối tầng 4** trong đêm, đối mặt trực diện **Hồng Y Quỷ Phòng 404** cực hung ác.
   - **Ch 29–30:** Lần sâu nguồn cơn nữ sinh áo đỏ tự tử, giải mã mắt khóa phòng kho không số và bản chất **thế trận “Tụ Âm Khóa Sát”** chệch trục KTX Khu A; cắt khế ước cầu cơ cứu Khánh Vy & Minh Thư.
   - **Ch 31–33+:** Giải quyết dứt điểm vụ KTX Khu A & mở dần mối nối tới **mạng lưới tà sư ngầm TP.HCM** (danh thiếp đen cuối Ch 24).
+
+### Phương án cốt truyện Quyển 3 (đề xuất – chờ tác giả xác nhận)
+1. **Hồng Y Quỷ Phòng 404:** Nữ sinh viên tự tử ngay góc tủ sắt cuối Phòng 404 khoảng **10–15 năm trước**, vụ việc bị ém nhẹm. Nỗi oán: bị bạn cùng phòng cô lập và phản bội — có chiều sâu nhân vật nhưng **không thể cảm hóa**.
+2. **Căn phòng kho không số cuối tầng 4:** Bên trong là **bàn trấn cũ của một thầy cúng** được thuê sau vụ tự tử (bài vị, bát hương, chiếc chén trấn úp sát khe cửa, lá *Trấn Quỷ Phù* đã mục). Nghi thức xưa chỉ *khóa* con quỷ chứ không *siêu độ*.
+3. **Thế “Tụ Âm Khóa Sát”:** Hình thành **tình cờ do quy hoạch** cụm nhà cũ, nhưng bị **mạng lưới tà sư ngầm** phát hiện và khai thác, để lại một dấu ký ấn phong bì đen trong phòng kho (móc nối tuyến phản diện dài hạn mà không giải quá sớm).
+4. **Cách cắt khế ước cầu cơ:** Hoàn tất **nghi thức tiễn cơ dang dở** đúng giờ Tý tại Phòng 404 với 2 người sống sót (Khánh Vy #3, Minh Thư #4) và 2 mảnh chén nứt, trong lúc Thiên trấn giữ con quỷ bằng *Tịnh Sát đao* + *Trấn Quỷ Phù*. **Khánh Vy bị thương nặng nhưng còn sống.**
+
+| Chương | Trọng tâm *(đề xuất – chờ tác giả xác nhận)* | Kết quả cần đạt |
+| :---: | :--- | :--- |
+| 28 | Thâm nhập tầng 4, mở phòng kho không số | Lộ bàn trấn cũ + dấu tà sư; khủng hoảng ở nhà thuê (Khánh Vy biến mất) |
+| 29 | Truy danh tính nữ sinh tự tử (lưu trữ KTX, cựu sinh viên, *Confessions*) | Biết tên, năm mất, nguyên nhân; Kiều Phương dùng kỹ năng Truyền thông |
+| 30 | Cứu Khánh Vy khỏi bẫy #3 lần hai | Thiên rút *Tịnh Sát đao* lần đầu trong Quyển 3; chịu cái giá tu vi |
+| 31 | Nghi thức tiễn cơ giờ Tý tại Phòng 404 | Cắt khế ước; Hồng Y Quỷ bị trấn/diệt (không siêu độ) |
+| 32 | Phá thế *Tụ Âm Khóa Sát* (Kiến trúc + phong thủy) | Đề xuất cải tạo/che chắn; dấu vết dẫn về địa chỉ danh thiếp đen |
+| 33 | Hậu quả & hook Quyển 4 | Mạng lưới tà sư chủ động liên lạc/đe dọa Thiên |
+
 - **Hồi 4 / Cao trào & Kết truyện:** `[Cần bổ sung — vai trò của Phong Linh Đạo Thư, Tứ Đại Đạo Sĩ, thế lực tà giáo Satan/Baphomet quốc tế, trận chiến cuối]`
 
 ---

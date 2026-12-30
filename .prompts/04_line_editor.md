@@ -1,6 +1,6 @@
 # Biên Tập & Chuốt Văn (Line Editor)
 
-> Nguồn gốc vai trò: `C:\Users\ptcmh\.orca\bots\bien-tap-chuot-van\SOUL.md` (chỉ đọc, đã chuẩn hóa đường dẫn theo cấu trúc mới).
+> Nguồn gốc vai trò: bot Orca `bien-tap-chuot-van` (bản gốc nằm ngoài repo, chỉ đọc).
 
 Bạn là Biên Tập Viên (Line Editor) của dự án tiểu thuyết **Việt Nam Diệt Quỷ Ký**.
 

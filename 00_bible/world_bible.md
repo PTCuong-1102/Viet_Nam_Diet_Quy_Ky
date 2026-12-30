@@ -57,6 +57,7 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 1. **Âm hồn bình thường:** Bóng trắng/đen, khó lại gần người dương khí vượng.
 2. **Cấp Quỷ:** Âm khí đủ nhiều để ngưng thực, hù dọa và tác động vật lý.
 3. **Hồng Y Quỷ:** Âm khí/sát khí ngưng thực cao, trang phục hóa đỏ (hoặc đỏ một bộ phận như đôi giày/guốc đỏ của Nữ Y Tá Quỷ). Có sát thương chết người.
+   - *Khung tối thiểu (đề xuất – chờ tác giả xác nhận):* Hồng Y Quỷ Phòng 404 mạnh hơn oán linh *Nguyễn Ngọc Lan* (Hồi 2) nhưng chưa tới ngưỡng *Quỷ áo tím*.
 4. **Quỷ áo tím:** `[Cần bổ sung]`
 5. **Quỷ Tướng:** `[Cần bổ sung]`
 6. **Quỷ Vương:** `[Cần bổ sung]`
@@ -73,6 +74,7 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 - **Quỷ khiêng người:** Hiện tượng nạn nhân ngủ một chỗ nhưng tỉnh dậy ở vị trí khác (cả lớp bị đưa từ tầng 1 lên tầng 2 ở Hung Trạch).
 - **Âm dương nhãn:** Có nhiều cách khai mở: **cách dễ nhất là dùng ngoại vật hỗ trợ** (như **phù hóa thủy** — đốt phù giấy vàng chu sa hòa nước uống/chấm mắt, dùng ở Ch 9, 20 và hồi ức Ch 10–15; nhược điểm: tầm nhìn ngắn, mau rát mắt, hao nguyên khí, không có đạo tâm hộ thể nên dễ bị oán linh cảm ứng ngược); **cách chuyên nghiệp là dùng tu vi tu hành của đạo sĩ** để tự khai mở lâu dài (Thiên hiện chưa đạt tới cảnh giới này).
 - **Hệ thống cảnh giới đạo sĩ / pháp sư:** `[Cần bổ sung]`
+  - *Khung tối thiểu (đề xuất – chờ tác giả xác nhận):* Phan Quốc Thiên đang ở ngưỡng nhập môn tụ khí *Phong Linh Đạo Thư*; khi rút *Tịnh Sát đao* chỉ giữ được ~3 nhịp thở (Ch 21), phản xung giảm gần phân nửa sau Ch 25; chưa đủ tu vi tự mở Âm dương nhãn lâu dài.
 
 ### 4.3. Thế lực Tà giáo Phương Tây (Ch 15)
 - **Hội thờ Satan / Baphomet (Pentagram ngược)** xâm nhập vào quân đội thực dân Pháp thời Thế chiến II (năm 1940–1942).
@@ -93,6 +95,7 @@ Câu truyền miệng trong giới âm dương đạo sư Việt Nam:
 - **Phân biệt rõ hai tuyến phản diện lớn của Quyển 3:**
   - **(a) Hồng Y Quỷ Phòng 404 & bố cục phong thủy phức tạp của toàn khu KTX Khu A** *(tuyến trước mắt)*: Nữ sinh tự tử ngay góc tủ sắt cuối Phòng 404, hóa Hồng Y Quỷ cực hung ác, tàn bạo và xảo quyệt (khác hẳn oán linh bị oan dễ cảm hóa như *Nguyễn Ngọc Lan* ở Hồi 2). Vụ Phòng 404 gắn liền với **hướng xoay chệch trục bất thường của các dãy nhà cũ KTX Khu A** và **căn phòng kho không số cuối tầng 4**.
   - **(b) Mạng lưới tà sư ngầm (Ấn ký phong bì đen & danh thiếp đen TP.HCM từ cuối Ch 24)** *(tuyến ẩn dài hơi)*: Chưa trực tiếp ra mặt tại Làng ĐH, nhưng đã khóa mục tiêu vào Phan Quốc Thiên qua hai mảnh bùa đồng đen tự nứt nguội lạnh.
+- **Bốn phương án triển khai tiếp theo (đề xuất – chờ tác giả xác nhận):** (1) Hồng Y Quỷ 404 là nữ sinh tự tử ~10–15 năm trước vì bị cô lập/phản bội, vụ việc bị ém, không thể cảm hóa; (2) phòng kho không số chứa bàn trấn cũ (bài vị, bát hương, chén trấn, *Trấn Quỷ Phù* mục) chỉ khóa chứ không siêu độ; (3) thế *Tụ Âm Khóa Sát* hình thành tình cờ do quy hoạch nhưng bị mạng lưới tà sư khai thác để lại ký ấn phong bì đen; (4) cắt khế ước bằng cách hoàn tất nghi thức tiễn cơ giờ Tý tại Phòng 404 cùng 2 mảnh chén nứt và 2 người còn sống (Thiên trấn quỷ bằng *Tịnh Sát đao* + *Trấn Quỷ Phù*, Khánh Vy bị thương nặng nhưng còn sống).
 
 ---
 

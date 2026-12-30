@@ -5,7 +5,7 @@
 ---
 
 ## 1. Vị trí hiện tại trong truyện
-- **Hồi:** Quyển 3 / Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá* (đã hoàn thiện & audit **Chương 27 — 5.430 từ**, tổng **27 chương / 93.983 từ**).
+- **Hồi:** Quyển 3 / Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá* (đã hoàn thiện & audit **Chương 27 — 5.430 từ**, tổng **27 chương / 103.932 từ**).
 - **Mốc thời gian:** **~23h00 đêm ngày thứ ba sau Rằm tháng 7 ÂL** (nối thẳng từ cảnh kết Ch 27).
 - **Địa điểm:** **Bãi đất tối sau hàng rào KTX ĐHQG Khu A** (bãi cỏ lau hướng Hồ Đá — nơi Thanh Trúc từng đốt bàn cầu cơ sáng nay) → hướng lên **hành lang mở tầng 4 KTX Khu A**, **Phòng 404** và **căn phòng kho không số khóa rỉ sét cuối tầng 4**.
 - **Khoảnh khắc mở màn Ch 28:** Mưa vừa ngớt, cả 5 tầng dãy nhà A tắt đèn im ắng; duy chỉ ô thông gió Phòng 404 và khe cửa phòng kho không số hắt ra ánh sáng đỏ sẫm mờ đục — và ngay trên mép lan can tầng 4, **một bóng áo đỏ mảnh khảnh đang ngồi vắt vẻo hai chân đung đưa, đầu cúi gập nhìn thẳng xuống đúng gốc cây xà cừ tối om nơi Thiên & Bảo Mập đang ẩn nấp!**

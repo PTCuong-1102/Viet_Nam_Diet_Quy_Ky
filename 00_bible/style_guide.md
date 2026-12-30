@@ -21,7 +21,7 @@
   - Ưu tiên **cảm giác vật lý & giác quan cụ thể**: mùi thuốc sát trùng di chuyển, tiếng nước nhỏ *tỏn tỏn*, hơi lạnh sau gáy, bóng tối đặc quánh, kim la bàn rung, tiếng dây thừng cót két, tiếng cười quái dị sát bên tai.
   - Xây dựng **điềm báo từ phong thủy, kiến trúc và lời kể dân gian** trước khi quỷ thật sự xuất hiện.
   - Giữ nhịp **"bình tĩnh quan sát -> phát hiện bất thường -> áp lực tâm lý tăng -> bùng nổ hành động"**.
-- **Chuyên môn đạo thuật / phong thủy:** Giải thích ngắn gọn, có câu trích dẫn/nguyên lý cổ (như *Thanh Long – Bạch Hổ*, *Bạch Hổ há miệng*, *ba ngọn dương hỏa*), nhưng tránh biến thành bài giảng wiki dài dòng làm đứt mạch hồi hộp (lưu ý: Ch 15 có đoạn giải thích biểu tượng Baphomet hơi mang tính bách khoa toàn thư).
+- **Chuyên môn đạo thuật / phong thủy:** Giải thích ngắn gọn, có câu trích dẫn/nguyên lý cổ (như *Thanh Long – Bạch Hổ*, *Bạch Hổ há miệng*, *ba ngọn dương hỏa*), nhưng tránh biến thành bài giảng wiki dài dòng làm đứt mạch hồi hộp *(đoạn giải thích Baphomet ở Ch 15 đã được cô đọng còn ~197 từ trong đợt biên tập)*.
 
 ---
 
@@ -46,7 +46,8 @@
   - *"tim đập thình thịch"*, *"sợ đến hồn siêu phách tán"*, *"mặt cắt không còn giọt máu"*, ***"mặt cắt không còn sắc hồng"***, *"không khí nặng nề, u ám, ngột ngạt như dây đàn sắp đứt"*, ***"dây thần kinh căng như sắp đứt"***, *"ánh trăng lạnh lẽo như đang chế giễu"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*.
 - Tránh lặp từ yếu / từ nối sáo (phát hiện dày ở Ch 25–26): ***"đột ngột"***, ***"lập tức"***, ***"rõ mồn một"***, *"vô cùng"*, *"rất"*, *"đột nhiên"*, *"thực sự"* nhiều lần trong cùng một chương/đoạn.
 - **Cấm dùng từ `y tá` ngoài hồi ức bệnh xá Đắk Lắk (Ch 10–16)** để tránh gợi nhầm liên tưởng tới *Nữ Y Tá Quỷ* (ở Quyển 3 dùng đúng *nhân viên cấp cứu / bác sĩ / điều dưỡng*).
-- Tránh chèn các câu giải thích như copy từ Wikipedia (ví dụ: lịch sử Pentagram ở Ch 15 nên được cô đọng thành đối thoại/ghi chú ngắn).
+- Tránh chèn các câu giải thích như copy từ Wikipedia.
+- **Quy chuẩn định dạng & trạng thái (kiểm tra tự động bởi `scripts/verify_novel.py`):** toàn bộ lời thoại dùng ngoặc kép cong `“…”` (cân bằng trong từng đoạn; không dùng gạch đầu dòng `- ` hay ngoặc thẳng `"`); độ dài đoạn khuyến nghị ≤200 từ (trần cứng 400 từ); từ nối yếu (`đột nhiên`, `lập tức`, `đột ngột`) tối đa 5 lần/chương; `status` frontmatter chỉ nhận `draft` → `edited` → `final`.
 - Tránh tiếng Anh/slang lệch tông trong cảnh kinh dị căng thẳng (trừ khi đúng khẩu khí tự nhiên của Bảo Mập/học sinh gen Z).
 
 ---
