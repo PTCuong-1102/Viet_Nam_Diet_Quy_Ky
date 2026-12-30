@@ -1,6 +1,6 @@
 ---
 chapter: 26
-arc: "Quyển 3: Phòng 404 & Bố Cục Ký Túc Xá"
+arc: "Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá"
 word_count: 5277
 status: edited
 ---

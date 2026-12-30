@@ -1,6 +1,6 @@
 # Scene Beats — Chương 27: Bố Cục Chệch Trục
 
-- **Hồi:** Quyển 3 / Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá*
+- **Hồi:** Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá*
 - **Bản thảo tương ứng:** `02_drafts/ch27_draft.md` *(đã bàn giao Biên Kịch Chính triển khai)*
 - **POV:** Ngôi thứ ba hạn chế (Phan Quốc Thiên — `Thiên` / `cậu`; Kiều Phương — `Phương` / `cô`; Bảo Mập — `Bảo Mập` / `Bảo` / `hắn`; Minh Thư & Khánh Vy; cấm `anh ta` / `anh ấy` / `hắn ta` / `cô ta` / `cậu ta`)
 - **Địa điểm:** Cổng & quán nước sát KTX ĐHQG Khu A (đường Tạ Quang Bửu) → Căn nhà thuê chung (P. Linh Trung / P. Đông Hòa) → Bãi đất tối sát hàng rào sau KTX Khu A (hướng Hồ Đá)

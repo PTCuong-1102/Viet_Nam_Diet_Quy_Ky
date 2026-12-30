@@ -1,6 +1,6 @@
 # Scene Beats — Chương 26: Chuỗi Trùng Hợp Ở Dãy Nhà A
 
-- **Hồi:** Quyển 3 / Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá*
+- **Hồi:** Hồi 3 — *Phòng 404 & Bố Cục Ký Túc Xá*
 - **Bản thảo tương ứng:** `02_drafts/ch26_draft.md` *(đã bàn giao Biên Kịch Chính triển khai)*
 - **POV:** Ngôi thứ ba (chủ yếu bám sát **góc nhìn nhóm nữ sinh Phòng 404 & hiện trường KTX Khu A**, xen kẽ một phân đoạn ngắn bên ngoài của Thiên – Kiều Phương – Bảo Mập nhưng **TUYỆT ĐỐI CHƯA để nhóm Thiên tham gia điều tra vụ việc ở chương này**)
 - **Địa điểm:** Sân & Phòng 404 KTX ĐHQG Khu A → Quán nước sát cổng KTX & căn nhà thuê chung → Bãi đất vắng sau KTX (hướng Hồ Đá) → Hành lang mở tầng 4 KTX Khu A

@@ -1,6 +1,6 @@
 # Scene Beats — Chương 25: Cổng Làng Đại Học & Đêm Rằm Phòng 404
 
-- **Hồi:** Quyển 3 / Hồi 3 — Phòng 404 & Bố Cục Ký Túc Xá *(Chương mở đầu Quyển 3)*
+- **Hồi:** Hồi 3 — Phòng 404 & Bố Cục Ký Túc Xá *(Chương mở đầu Hồi 3)*
 - **Bản thảo tương ứng:** `02_drafts/ch25_draft.md` *(CHƯA triển khai — chờ Chủ sở hữu duyệt bàn giao)*
 - **POV:** Ngôi thứ ba hạn chế (Phan Quốc Thiên — `Thiên` / `cậu`; Quốc Bảo — `Bảo Mập` / `Bảo` / `hắn`; Kiều Phương — `Phương` / `cô`; Ông nội — `ông nội` / `ông`; Minh Thư / Ngọc Hân / Khánh Vy / Thanh Trúc — gọi đúng tên hoặc `cô`/`cô bạn`; cấm `anh ta` / `anh ấy` / `hắn ta` / `cô ta` / `cậu ta`)
 - **Địa điểm:** Nhà 3 tầng của Thiên (TP. Quy Nhơn, hè cuối cấp 3) → Căn nhà nguyên căn thuê chung gần Làng Đại học (P. Linh Trung / P. Đông Hòa) → Phòng 404, KTX nữ Khu A (đường Tạ Quang Bửu, ĐHQG TP.HCM) → Căn nhà thuê lúc rạng sáng & sáng hôm sau
@@ -8,7 +8,7 @@
 - **Tài nguyên hiện có / cập nhật trong chương:**
   - *Tịnh Sát đao* (trong vỏ chữ *"Tịnh"* — sau khi học nhập môn *Phong Linh Đạo Thư*, Thiên ổn định dương hỏa hơn, giảm phản xung nhưng vẫn chưa đủ tu vi tự mở Âm dương nhãn lâu dài).
   - *Ngũ Hành Dưỡng Hồn Quan* (`0/200` phòng đang dùng).
-  - **Trang bị mới ông nội cấp trước khi vào TP.HCM:** **Đoản kiếm gỗ đào mới đã khai quang** + bộ phù mới (`Trấn Âm Phù`, `Trấn Quỷ Phù`, `Phá Sát Phù`, `Khai Nhãn Phù`) — số lượng cụ thể do Biên Kịch Chính ghi rõ khi mở gói phù (giữ xuyên suốt Quyển 3).
+  - **Trang bị mới ông nội cấp trước khi vào TP.HCM:** **Đoản kiếm gỗ đào mới đã khai quang** + bộ phù mới (`Trấn Âm Phù`, `Trấn Quỷ Phù`, `Phá Sát Phù`, `Khai Nhãn Phù`) — số lượng cụ thể do Biên Kịch Chính ghi rõ khi mở gói phù (giữ xuyên suốt Hồi 3).
   - Vật chứng cũ từ Hồi 2: hai mảnh bùa đồng đen đã nứt và dao găm Tây Âu hình rắn vẫn nằm trong sự canh giữ cẩn trọng của ông nội / theo lời dặn đề phòng mạng lưới tà sư TP.HCM.
 
 ---
@@ -59,5 +59,5 @@
   - Quỷ Phòng 404: **nữ sinh viên từng tự tử ngay trong Phòng 404**, hóa **Hồng Y Quỷ cực hung ác, tàn bạo và xảo quyệt** — KHÔNG viết thành vong vãng lai hay dễ cảm hóa.
   - Chuỗi án: tai nạn hy hữu kinh hoàng kiểu *Final Destination*, mở đầu bằng **Ngọc Hân trong nhà tắm Phòng 404** (không có dấu vết án mạng rõ ràng).
   - Tuyến dài hơi: gợi mở **bố cục kiến trúc – phong thủy phức tạp của toàn khu KTX ĐHQG**.
-- **Thuật ngữ chuẩn & Cấm từ:** Chỉ dùng `Trấn Âm Phù`, `Trấn Quỷ Phù`, `Phá Sát Phù`, `Khai Nhãn Phù` / `phù hóa thủy`, `Ngũ Hành Dưỡng Hồn Quan`, `Tịnh Sát đao`, `Phong Linh Đạo Thư`, `Hồng Y Quỷ`. Tuyệt đối **0** `Trấn Thủy Phù`/`trấn thủy`, `Chấn Âm`, `phản phím`, `y tá` (trong phần Quyển 3), `kiếm đồng tiền`.
+- **Thuật ngữ chuẩn & Cấm từ:** Chỉ dùng `Trấn Âm Phù`, `Trấn Quỷ Phù`, `Phá Sát Phù`, `Khai Nhãn Phù` / `phù hóa thủy`, `Ngũ Hành Dưỡng Hồn Quan`, `Tịnh Sát đao`, `Phong Linh Đạo Thư`, `Hồng Y Quỷ`. Tuyệt đối **0** `Trấn Thủy Phù`/`trấn thủy`, `Chấn Âm`, `phản phím`, `y tá` (trong phần Hồi 3), `kiếm đồng tiền`.
 - **Luật Âm dương nhãn:** Hè học nhập môn *Phong Linh Đạo Thư* chỉ giúp Thiên ổn định dương hỏa và giảm phản xung *Tịnh Sát đao* — cậu vẫn **chưa thể tự mở Âm dương nhãn lâu dài bằng tu vi**, ở Cảnh 4 chỉ cảm ứng qua la bàn, *Ngũ Hành Dưỡng Hồn Quan*, *Tịnh Sát đao* và trực giác phong thủy.

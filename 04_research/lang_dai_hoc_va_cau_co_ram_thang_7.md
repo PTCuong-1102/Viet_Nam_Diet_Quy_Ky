@@ -1,6 +1,6 @@
 # Tư liệu Nghiên cứu: Làng Đại học Thủ Đức, Cầu Cơ Rằm Tháng 7 & Hồng Y Quỷ Phòng 404
 
-> Tài liệu tham chiếu thực địa và văn hóa – tâm linh phục vụ **Quyển 3 / Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá** (*Việt Nam Diệt Quỷ Ký*, bắt đầu từ Chương 25).
+> Tài liệu tham chiếu thực địa và văn hóa – tâm linh phục vụ **Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá** (*Việt Nam Diệt Quỷ Ký*, bắt đầu từ Chương 25).
 > Phân biệt rõ giữa **địa lý thực tế** (tham khảo không gian ĐHQG TP.HCM) và **kiến thức dân gian / Đạo giáo hư cấu hóa** phục vụ không khí kinh dị – linh dị.
 
 ---
@@ -62,7 +62,7 @@ Ba đại kỵ chí mạng (tương ứng trực tiếp với vụ Phòng 404):
   - Mọi mắt xích nhìn rời rạc đều là "trục trặc kỹ thuật/xui xẻo trùng hợp", khiến **khám nghiệm pháp y không tìm được dấu vết án mạng đủ rõ để công an can thiệp sâu**.
 
 ### 2.5. Bố cục kiến trúc – phong thủy trận pháp cấp cụm tòa nhà KTX
-- **Nguyên lý cốt lõi:** Ở Hồi 1 (*Hung Trạch Đà Lạt*) là phong thủy một căn nhà đơn lẻ; ở Hồi 2 (*Giếng cổ*) là một huyệt tử thủy trong sân trường cũ. Sang **Quyển 3**, mức độ được nâng lên cấp **cụm công trình đô thị quy mô lớn**.
+- **Nguyên lý cốt lõi:** Ở Hồi 1 (*Hung Trạch Đà Lạt*) là phong thủy một căn nhà đơn lẻ; ở Hồi 2 (*Giếng cổ*) là một huyệt tử thủy trong sân trường cũ. Sang **Hồi 3**, mức độ được nâng lên cấp **cụm công trình đô thị quy mô lớn**.
 - **Đầu mối đầu tiên đã lộ diện (Ch 26 — ảnh chụp màn hình bình luận bị xóa trên *Confessions Làng ĐH* do Bảo Mập giữ):**
   - **Hướng xoay chệch trục bất thường của các dãy nhà cũ KTX Khu A:** Lệch chuẩn thiết kế đón nắng gió thông thường, ép luồng gió lạnh từ **Hồ Đá** dồn thẳng vào mặt trong hành lang.
   - **Căn phòng kho không số luôn khóa rỉ sét cuối hành lang mở tầng 4** (nằm sát khúc cua cầu thang, ngay cạnh vị trí xảy ra tai nạn #2 của Thanh Trúc).
@@ -70,4 +70,4 @@ Ba đại kỵ chí mạng (tương ứng trực tiếp với vụ Phòng 404):
 - **Cách triển khai trong cốt truyện (tạo đất diễn cho Bảo Mập + Thiên):**
   - Vụ Phòng 404 **chỉ là một mắt xích / điểm rò rỉ**, không phải câu chuyện độc lập khép kín.
   - Khi đặt bản đồ mặt bằng **các dãy KTX Khu A**, **trục hành lang nối tiếp**, **hướng thoát nước – cầu thang**, **căn phòng kho không số bị khóa** cùng vị trí **Hồ Đá** chồng lên nhau bằng tư duy **Kiến trúc** của Bảo Mập và **la bàn / *Phong Linh Đạo Thư*** của Thiên, cả hai sẽ nhận ra toàn khu đang tạo thành một **bố cục phong thủy / trận pháp cực kỳ phức tạp** (gây tích tụ âm khí bất thường và dẫn dòng sát khí có chủ đích).
-  - Bố cục này cũng mở sẵn đường móc nối về sau với **mạng lưới tà sư ngầm TP.HCM** (từ danh thiếp đen cuối Ch 24), giúp Quyển 3 phát triển nhiều lớp bí ẩn chặt chẽ và quy mô hơn hẳn hai hồi trước.
+  - Bố cục này cũng mở sẵn đường móc nối về sau với **mạng lưới tà sư ngầm TP.HCM** (từ danh thiếp đen cuối Ch 24), giúp Hồi 3 phát triển nhiều lớp bí ẩn chặt chẽ và quy mô hơn hẳn hai hồi trước.

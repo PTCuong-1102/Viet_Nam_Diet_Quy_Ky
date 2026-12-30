@@ -45,7 +45,7 @@
 - Tránh lặp lại quá dày các cụm sáo rỗng / cận AI slop:
   - *"tim đập thình thịch"*, *"sợ đến hồn siêu phách tán"*, *"mặt cắt không còn giọt máu"*, ***"mặt cắt không còn sắc hồng"***, *"không khí nặng nề, u ám, ngột ngạt như dây đàn sắp đứt"*, ***"dây thần kinh căng như sắp đứt"***, *"ánh trăng lạnh lẽo như đang chế giễu"*, *"xé toạc màn đêm"*, *"lên tận xương tủy"*.
 - Tránh lặp từ yếu / từ nối sáo (phát hiện dày ở Ch 25–26): ***"đột ngột"***, ***"lập tức"***, ***"rõ mồn một"***, *"vô cùng"*, *"rất"*, *"đột nhiên"*, *"thực sự"* nhiều lần trong cùng một chương/đoạn.
-- **Cấm dùng từ `y tá` ngoài hồi ức bệnh xá Đắk Lắk (Ch 10–16)** để tránh gợi nhầm liên tưởng tới *Nữ Y Tá Quỷ* (ở Quyển 3 dùng đúng *nhân viên cấp cứu / bác sĩ / điều dưỡng*).
+- **Cấm dùng từ `y tá` ngoài hồi ức bệnh xá Đắk Lắk (Ch 10–16)** để tránh gợi nhầm liên tưởng tới *Nữ Y Tá Quỷ* (ở Hồi 3 dùng đúng *nhân viên cấp cứu / bác sĩ / điều dưỡng*).
 - Tránh chèn các câu giải thích như copy từ Wikipedia.
 - **Quy chuẩn định dạng & trạng thái (kiểm tra tự động bởi `scripts/verify_novel.py`):** toàn bộ lời thoại dùng ngoặc kép cong `“…”` (cân bằng trong từng đoạn; không dùng gạch đầu dòng `- ` hay ngoặc thẳng `"`); độ dài đoạn khuyến nghị ≤200 từ (trần cứng 400 từ); từ nối yếu (`đột nhiên`, `lập tức`, `đột ngột`) tối đa 5 lần/chương; `status` frontmatter chỉ nhận `draft` → `edited` → `final`.
 - Tránh tiếng Anh/slang lệch tông trong cảnh kinh dị căng thẳng (trừ khi đúng khẩu khí tự nhiên của Bảo Mập/học sinh gen Z).
