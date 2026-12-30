@@ -2,7 +2,7 @@
 chapter: 25
 arc: "Quyển 3: Phòng 404 & Bố Cục Ký Túc Xá"
 word_count: 4890
-status: draft
+status: edited
 ---
 CHƯƠNG 25: Cổng Làng Đại Học & Đêm Rằm Phòng 404
 

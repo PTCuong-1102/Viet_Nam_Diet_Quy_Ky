@@ -2,7 +2,7 @@
 chapter: 26
 arc: "Quyển 3: Phòng 404 & Bố Cục Ký Túc Xá"
 word_count: 5277
-status: draft
+status: edited
 ---
 CHƯƠNG 26: Chuỗi Trùng Hợp Ở Dãy Nhà A
 

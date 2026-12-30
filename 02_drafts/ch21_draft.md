@@ -2,7 +2,7 @@
 chapter: 21
 arc: "Hồi 2: Khu Phòng Học Cũ"
 word_count: 4380
-status: draft
+status: edited
 ---
 CHƯƠNG 21: Tịnh Sát Xuất Vỏ
 

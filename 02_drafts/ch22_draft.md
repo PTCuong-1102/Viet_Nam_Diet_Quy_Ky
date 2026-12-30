@@ -2,7 +2,7 @@
 chapter: 22
 arc: "Hồi 2: Khu Phòng Học Cũ"
 word_count: 4845
-status: draft
+status: edited
 ---
 CHƯƠNG 22: Di Vật Dưới Miệng Giếng
 

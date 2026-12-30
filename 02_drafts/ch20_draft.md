@@ -2,7 +2,7 @@
 chapter: 20
 arc: "Hồi 2: Khu Phòng Học Cũ"
 word_count: 4260
-status: draft
+status: edited
 ---
 CHƯƠNG 20: Dấu Vết Trên Lầu Bốn
 

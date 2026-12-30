@@ -2,7 +2,7 @@
 chapter: 27
 arc: "Quyển 3: Phòng 404 & Bố Cục Ký Túc Xá"
 word_count: 5430
-status: draft
+status: edited
 ---
 CHƯƠNG 27: Bố Cục Chệch Trục
 
@@ -172,7 +172,7 @@ Khánh Vy ôm mặt khóc ngất đi trong cơn hoảng loạn tột cùng: “T
 
 Cậu quay sang nhìn Bảo Mập: “KTX nữ đêm khuya khóa cổng thẻ từ, có bảo vệ trực với camera hành lang. Mày vừa soi bản đồ vệ tinh xong, có lối nào áp sát mặt sau dãy nhà A không?”
 
-Bảo Mập nuốt khan một ngụm nước bọt, hai chân vẫn còn hơi run khi nhớ tới bóng áo đỏ dưới đáy nồi inox ban nãy, nhưng cái khí chất *"anh em sinh tử"* từ bệnh xá Đắk Lắk tới giếng cổ Quy Nhơn vẫn khiến hắn gật đầu cái rụp rồi vớ ngay chiếc đèn pin nhỏ trên bàn:
+Bảo Mập nuốt khan một ngụm nước bọt, hai chân vẫn còn hơi run khi nhớ tới bóng áo đỏ dưới đáy nồi inox ban nãy, nhưng cái khí chất *“anh em sinh tử”* từ bệnh xá Đắk Lắk tới giếng cổ Quy Nhơn vẫn khiến hắn gật đầu cái rụp rồi vớ ngay chiếc đèn pin nhỏ trên bàn:
 
 “Có! Mặt sau dãy nhà A giáp bãi cỏ lau hướng Hồ Đá có một đoạn hàng rào thấp kẹp cạnh trục ống nước kỹ thuật với dãy cây xà cừ rậm, góc đó khuất hoàn toàn camera cổng chính. Tao đi với mày tới quan sát địa hình tầng bốn!”
 

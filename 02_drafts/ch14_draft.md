@@ -2,72 +2,106 @@
 chapter: 14
 arc: "Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị"
 source_docx: "_archive/original_docx/Bệnh Xá Kinh Dị/Chương 14_ Lịch Sử Đen Tối (1).docx"
-word_count: 1848
-status: draft_3rd_person
+word_count: 2601
+status: edited
 ---
 
 Chương 14: Lịch Sử Đen Tối (1)
 
-Ngay khi cái mùi thuốc sát trùng ấy xộc lên mũi, Thiên đã bật dậy, giơ thanh kiếm đồng tiền của mình lên phía trước, vào ngay tư thế phòng thủ bởi vì cậu biết sau cái mùi này sẽ xuất hiện một số thứ không được sạch sẽ. Và đúng như cậu nghĩ, ngay sau khi vừa vào thế thì Thiên liền thấy phía trước cửa căn phòng mà cậu và Bảo Mập đang ở có một cái bóng vừa lướt qua. Đến cả Thiên đã chuẩn bị tinh thần kỹ càng trước mà còn hơi giật mình thì khỏi nói tới Bảo Mập — tên này thậm chí còn hét lên một tiếng sau đó ôm chặt cái tủ vừa mới đè lên chân của hắn xong.
+Ngay khi cái mùi thuốc sát trùng hăng nồng kia xộc thẳng lên mũi, Thiên bật phắt dậy. Hai chân mở rộng vào thế thủ, tay phải cậu giơ thẳng thanh kiếm đồng tiền mượn của ông nội chếch trước ngực, tay trái luồn sẵn vào túi áo chạm chặt lấy lá bùa hộ thân phòng biến cố. Cậu quá hiểu thứ mùi đó báo hiệu điều gì: ở tầng hai, cứ hễ nó nồng lên là lưỡi dao lạnh ngắt đã kề sát cổ rồi.
 
-Thiên với Bảo Mập vẫn đang chờ xem có ai xông vào hay không nhưng không, không có thứ gì xông vào cả; mọi thứ dường như rơi vào tĩnh lặng, như chưa hề có bất cứ chuyện gì xảy ra.
+Đúng như dự đoán, vừa ổn định thế đứng chưa được nửa nhịp, ngay phía ngoài khung cửa trống của phòng cấp cứu bỗng có một cái bóng trắng xóa lướt vụt qua. Nhanh tới mức Thiên dù đã đề phòng trước vẫn khẽ giật mình, hơi thở nghẹn lại trong cổ họng. Còn Bảo Mập ngồi sau lưng thì khỏi phải nói — hắn bật ra một tiếng á nghẹt cứng rồi nhào ngang ôm ghì lấy chính cái tủ gỗ vừa đè chân mình ban nãy, mắt nhắm tịt, vai co rúm run bần bật.
 
-"Này…. Này, tại sao không có gì xảy ra vậy?" — Bảo Mập run run nói.
+Thiên nín thở chờ đợi một đòn đánh lén từ ngoài cửa, lòng bàn tay siết cán kiếm rịn mồ hôi. Nhưng một giây, hai giây, rồi mười giây trôi qua… Không hề có thứ gì xông vào cả. Không tiếng gió rít, không bóng người lao qua ngưỡng cửa bê tông sứt mẻ. Hành lang bên ngoài lại rơi vào im ắng, tựa như chưa hề có chuyện gì xảy ra.
 
-"Tao cũng đang thắc mắc đây." — Thiên trả lời.
+“Này… này, tại sao không có gì xảy ra vậy?” Bảo Mập he hé một bên mắt ngó ra cửa, giọng run cầm cập.
 
-Thật sự thì trường hợp này dù cho Thiên lúc ấy đã theo ông nội đi khắp nơi cũng có chút không hiểu tại sao lại như vậy. Chẳng lẽ con quỷ lại xuất hiện vờn qua hai đứa một chút rồi đi, không làm gì? Quá bất hợp lý. Nhưng chẳng lẽ căn phòng này có gì đó dị thường mà nó không thể tiến vào sao? Nếu như cái bóng trắng đó tiến vào trong phòng thì còn dễ nói, đằng này nó cứ như mèo vờn chuột, thật là khó chịu. Thiên cũng không bỏ xuống cảnh giác; trong trường hợp này thì chỉ cần mất tập trung một chút là có thể đi về miền cực lạc ngay.
+“Tao cũng đang thắc mắc đây,” Thiên thì thầm, mắt vẫn dán chặt khoảng tối ngoài hành lang.
 
-Đợi một lúc lâu sau vẫn không thấy những gì mình đề phòng, mọi thứ dường như im ắng một cách kỳ lạ; trong phòng chỉ còn nghe được tiếng thở của Thiên và tiếng rung cầm cập của Bảo Mập. Nhưng điều làm Thiên lo lắng chính là mùi thuốc sát trùng vẫn không biến mất; đây là nguyên nhân cậu không thể nào thả lỏng cảnh giác được. Đang lúc cậu suy nghĩ thì thứ mà Thiên đang "mong đợi" dường như đã tới.
+Chuyện này thực sự khó hiểu. Dù hồi ấy Thiên theo ông nội chưa lâu, cậu vẫn đủ kinh nghiệm để thấy rõ sát tính của thứ vừa chạm trán trên tầng hai. Một con quỷ đã dám chém rụng tóc người, tỏa sát khí ngút trời như thế, làm gì có chuyện chạy xuống đây chỉ lướt qua vờn hai đứa một cái rồi biến mất? Quá bất hợp lý. Chẳng lẽ đúng như Bảo Mập nói ban nãy, trong phòng cấp cứu cũ này thật sự có thứ gì đó dị thường khiến ả không thể bước vào?
 
-"Há há há há…." — Một tiếng cười rùng rợn vang lên từ phía ngoài căn phòng.
+Nếu bóng trắng kia lao thẳng vào liều mạng thì Thiên còn biết đường ứng phó, đằng này cứ lẩn khuất ngoài tối như mèo vờn chuột, cảm giác bị rình rập mà chẳng rõ khi nào nhát dao bổ xuống thật khó chịu. Cậu không dám buông lơi cảnh giác chút nào; giữa cảnh hiểm nghèo này, chỉ cần mất tập trung một nhịp thôi là bỏ mạng ngay.
 
-Nó dường như đang tiến gần căn phòng mà hai đứa đang đứng, và rồi, bên trong không khí mờ ảo ngoài hành lang bệnh xá, một bóng người phụ nữ màu trắng hiện ra; ả lướt đi trong không trung, nổi bật chính là đôi giày màu đỏ, và… gương mặt trống trơn không có gì. Thiên đoán không sai, con quỷ y tá vô diện này còn quay lại.
+Đợi thêm một lúc lâu nữa vẫn chẳng thấy thứ mình đề phòng. Căn phòng rộng chỉ còn tiếng thở kiềm chế của Thiên, tiếng răng va lạch cạch của Bảo Mập, và thi thoảng một giọt nước từ xa rơi xuống nền gạch nghe khô khốc giữa sự im ắng đặc quánh. Đằng sau Thiên, cái tủ gỗ thỉnh thoảng khẽ kêu *cọt kẹt* mỗi lần Bảo Mập đổi tư thế run rẩy, làm cậu tưởng như có gì vừa động đậy ngay sát góc tường. Điều khiến gáy Thiên lạnh toát chính là mùi thuốc sát trùng hăng gắt kia vẫn chưa hề tan. Nó treo lơ lửng ngay sát khung cửa như một bức màn vô hình, ngai ngái cay xè nơi sống mũi. Mùi chưa mất nghĩa là thứ đó vẫn đang lởn vởn quanh đây.
 
-Cậu siết chặt thanh kiếm đồng tiền trong tay, nhìn thẳng về phía hành lang nơi con nữ quỷ đang đứng; trán Thiên lúc này đã đổ đầy mồ hôi. Còn Bảo Mập thì khỏi phải nói, hắn sắp ngất tới nơi rồi.
+Và ngay khi cậu đang căng đầu tính đường lui, thứ Thiên “mong đợi” dường như đã tới.
 
-"Há há há há…" — Tiếng cười quái dị của con quỷ lại vang lên.
+“Há há há há…”
 
-Với tiếng cười đang dần to lên trong không gian thì con quỷ áo trắng, nổi bật với chiếc giày đỏ, vẫn đang dần lướt tới gần về phía cánh cửa phòng mà hai đứa đang ở; sự khủng bố dường như đang tăng dần theo cấp số nhân, và cả âm khí xung quanh nữa, khiến cho Thiên và Bảo Mập cả hai đều cảm thấy khó thở như có vật gì đè lên ngực vậy.
+Một tràng cười rùng rợn vang lên từ sâu trong hành lang, dội qua tường đá ẩm lạnh rồi dồn thẳng về phía căn phòng, mỗi lúc một gần hơn. Thiên siết chặt mép lá bùa hộ thân trong túi, nheo mắt nhìn chằm chằm ra khoảng không mờ ảo ngoài cửa.
 
-Nhưng rồi không như Thiên nghĩ rằng con quỷ đó sẽ tiến vào truy sát hai đứa; nó chỉ lướt tới trước cửa rồi đứng đó, cũng không tiến vào bên trong phòng, dường như đang ngần ngại cái gì đó. Ngay sau đó ả chỉ tay thẳng vào mặt Thiên, như đang cảnh cáo cậu "coi chừng bà đó" — rồi tan biến vào trong không khí.
+Từ bóng tối đặc quánh ngoài hành lang, một bóng dáng phụ nữ mặc bộ đồ trắng toát chậm rãi trôi ra. Đôi chân ả không chạm xuống sàn bụi mà lướt đi êm ru giữa không trung. Nổi bật đến chói mắt dưới gấu áo trắng là đôi giày đỏ sẫm. Gương mặt hướng thẳng về phía hai đứa trống trơn, phẳng lì không mắt không mũi, toát ra cảm giác lạnh lẽo dị dạng. Thiên đoán không sai: con quỷ y tá vô diện ban nãy còn quay lại.
 
-Không cần phải nói, cả Thiên lẫn Bảo Mập đều mặt sững sờ trước biểu hiện vô cùng nhân tính của con quỷ nữ này. Ngay sau đó cậu liền cảm thấy kỳ quặc: tại sao ả lại không lao vào luôn chứ? Đây là chuyện làm vô cùng trái ngược với những gì nữ quỷ thể hiện ở tầng trên khi gặp cậu.
+Trán cậu lấm tấm mồ hôi lạnh, một giọt chảy xéo xuống khóe mắt cay xè nhưng Thiên chẳng dám giơ tay lau. Toàn bộ gân cốt căng cứng, thanh kiếm đồng tiền dựng đứng trước ngực hơi rung nhẹ theo nhịp thở dồn nén. Còn Bảo Mập đằng sau thì khỏi nói, mặt trắng bệch gần bằng vôi tường, hai tay bấu mép tủ gỗ đến cứng đờ, bộ dạng như sắp ngất xỉu tới nơi rồi.
 
-Thiên nhìn xung quanh phòng: chẳng lẽ trong phòng này có gì đó không tầm thường, thứ có thể khiến cho một con lệ quỷ không dám bước vào? Cậu bắt đầu đi tìm kiếm xung quanh xem là thứ gì đã ngăn nó lại. Lúc Thiên đang tìm kiếm thì Bảo Mập mới lắp bắp hỏi:
+“Há há há há…”
 
-"Này này Thiên, mày… mày tìm cái gì thế?"
+Tiếng cười quái dị ré lên thêm một lần nữa, gần hơn, sắc hơn. Cùng với từng đợt cười to dần, bóng áo trắng mang đôi giày đỏ vẫn chầm chậm lướt sát lại cánh cửa phòng cấp cứu. Nỗi khiếp hãi tăng lên rõ rệt, âm khí nặng nề tràn ngập không gian khiến cả Thiên lẫn Bảo Mập đều khó thở như có tảng đá lạnh đè thẳng lên ngực.
 
-"À tao đang tìm thử xem cái gì làm cho con quỷ đó không muốn tiến vào bên trong căn phòng này, rõ ràng khi nãy nó đã đến với một khuôn mặt cực kì sát khí." — Thiên trả lời.
+Thiên đã dồn sức xuống hai chân, tính bụng nếu ả vượt qua ngưỡng cửa là sẽ kẹp bùa hộ thân vung kiếm đồng tiền đánh chặn để mở đường. Thế nhưng chuyện tiếp theo lại hoàn toàn trái ngược dự liệu của cậu.
 
-"Mà mày không sợ hay sao, lúc nãy tao thấy mày còn định chiến với nó." — Bảo Mập nói.
+Con nữ quỷ lướt tới sát mép ngoài khung cửa trống rồi dừng hẳn lại. Mái tóc dài rủ rượi lay nhẹ trong gió lạnh, gấu áo trắng rũ xuống yên lìm, nhưng đôi giày đỏ tuyệt nhiên không tiến thêm nửa tấc qua vạch bê tông dưới chân. Cả hành lang lặng ngắt như tờ, chỉ còn hơi lạnh quánh đặc phả vào làm chân lông trên cánh tay Thiên dựng đứng hết cả lên. Ả đứng sững đó vài giây, dáng vẻ rõ ràng ngần ngại, vai hơi khựng lại cứ như có bức tường vô hình chặn ngang ngay trước mặt không cho phép xâm phạm.
 
-"Thì cũng có, nhưng nếu mà không chiến với nó thì chúng ta có khi không còn sống rời khỏi đây được nên phải chiến thôi, so với sợ những thứ này thì tao càng sợ biến thành bọn nó hơn. Với lại, làm thầy pháp mà khi gặp ma quỷ sợ đến không thể nào làm gì thì quá là nhục." — Thiên nói.
+Ngay sau đó, cánh tay trắng bệch của ả chậm rãi nhấc lên khỏi làn áo rộng, khớp ngón xương xẩu duỗi thẳng về phía phòng cấp cứu. Một ngón tay dài khẳng khiu chỉ thẳng vào mặt Thiên. Gương mặt trống trơn không hề có mắt ấy vẫn như găm chặt vào cậu, truyền sang một lời cảnh cáo lạnh buốt đầy rõ rệt: “Coi chừng bà đó.”
 
-Sau cuộc trò chuyện ngắn thì dường như Bảo Mập cũng đỡ sợ hơn nên hắn đã đứng dậy và giúp Thiên tìm thử xem có thứ gì có thể làm cho một con quỷ có cấp bậc hồng y như thế không dám tiến vào.
+Vừa dứt động tác ấy, bóng hình áo trắng cùng đôi giày đỏ tan biến dần vào không khí ẩm lạnh. Mùi thuốc sát trùng ngoài cửa cũng loãng nhanh rồi tắt hẳn, trả lại sự tĩnh mịch u ám cho tầng trệt.
 
-Nói tới các cấp bậc thì quỷ có các cấp bậc được chia theo màu sắc biểu hiện của bọn chúng. Âm hồn bình thường thường sẽ có bóng hình trắng và đen; đó là lý do tại sao người ta hay có những câu chuyện như ma nữ áo trắng, ma da đen thui từ đầu đến chân… Loại này khá khó lại gần và làm hại con người, bởi vì dương khí của người khá mạnh nên nếu tiếp cận quá gần, âm hồn dạng này rất dễ bị thương. Nếu âm hồn tồn tại được và tu luyện, hấp thu âm khí, sát khí từ trong không khí thì sẽ tiến cấp đến bước tiếp theo chính là cấp quỷ — nói trắng ra vẫn là âm hồn thôi nhưng âm khí nhiều hơn, có thể ngưng thực được, có thể hù dọa và tác động đến con người. Tiếp đến, những con quỷ ở cấp độ này khi tiếp tục tu luyện thì sẽ tiến tới cấp tiếp theo chính là cấp hồng y quỷ. Đến lúc này bọn quỷ có thể coi là nguy hại đối với con người; âm khí, sát khí của bọn chúng ngưng thực cực kỳ khiến màu sắc trên trang phục biến thành màu đỏ, hoặc đối với các trường hợp đặc biệt thì chúng sẽ chỉ đỏ một bộ phận nào đó — ví dụ như con quỷ nữ y tá lúc này thì chỉ có đôi giày màu đỏ. Còn tiếp tục tu luyện thêm nữa sẽ là bọn quỷ lợi hại hơn như quỷ áo tím; cao hơn nữa theo thứ tự còn có quỷ Tướng, quỷ Vương và quỷ Tiên. Những cấp bậc trên hồng y đều vô cùng lợi hại và với trình độ hiện tại lúc ấy của Thiên thì gặp chỉ có chết.
+Trong phòng cấp cứu, cả Thiên lẫn Bảo Mập đều sững sờ đứng chôn chân vài giây liền. Biểu hiện đầy nhân tính vừa rồi của con nữ quỷ khiến Thiên ngỡ ngàng và gai lạnh dọc gáy. Cậu hạ nhẹ mũi kiếm xuống, đầu óc quay cuồng. Tại sao ả không lao vào luôn chứ? Chuyện này trái ngược hoàn toàn với vẻ điên cuồng sát phạt mà ả thể hiện lúc đối mặt cậu trên tầng hai.
 
-Quay lại chuyện chính thì Thiên với Bảo Mập vẫn tìm kiếm thật kỹ từng ngóc ngách của căn phòng xem thử thứ gì đã khiến một con hồng y nữ quỷ oán khí ngút trời như thế không dám tiến vào. Được một lúc thì cả hai vẫn chẳng tìm được bất cứ thứ gì. Hắn nhìn Thiên và nói:
+“Bà đó” mà ả ám chỉ rốt cuộc là ai?
 
-"Thiên, mày có nhầm lẫn gì không chứ tao với mày tìm nãy giờ mà có thấy gì đâu?"
+Tạm gác nỗi nghi hoặc ấy lại, Thiên xoay đầu quan sát khắp phòng cấp cứu cũ. Chắc chắn phải có thứ gì bất thường ở đây. Một con lệ quỷ sát khí ngút trời như thế chẳng đời nào tự dưng tha mạng cho hai thằng nhóc người sống. Phải chăng trong phòng đang giấu thứ gì khiến ả không dám bước chân qua cửa?
 
-"Chắc chắn phải có gì đó, chứ nếu không thì dễ gì mà nữ quỷ ấy tha cho chúng ta." — Thiên phản pháo.
+Cậu liền men quanh chân tường, cúi sát rà từng mảng gạch bong tróc và góc tối sau đống gỗ mục. Thấy Thiên lúi húi tìm kiếm, Bảo Mập sau vài giây thở dốc lấy lại hơi mới rụt rè buông tay khỏi tủ thuốc, giọng lắp bắp:
 
-"Có lẽ bọn quỷ đó sợ mập này nên không vào thôi." — Mập càu nhàu.
+“Này… này Thiên, mày… mày tìm cái gì thế?”
 
-Nói xong câu đó, Bảo Mập tiếp tục giúp Thiên tìm kiếm, nhưng khi định bước đi thì không biết đã vấp phải thứ gì đó mà ngã dúi dụi, lăn lóc trên nền nhà.
+“À, tao tìm thử xem có gì làm cho con quỷ đó không muốn bước vào trong phòng không,” Thiên khều nhẹ mảnh vôi vỡ dưới chân rồi đáp. “Rõ ràng lúc nãy nó lướt tới mang sát khí nặng lắm, đâu dễ gì tự nhiên quay đi.”
 
-"Ú hu, ôi cái chân của ông, thằng cha nào mà đặt một cái vật gì vừa nặng vừa cứng giữa sàn thế kia." — Hắn vừa ngã vừa chửi đổng.
+Bảo Mập nuốt nước bọt, đầu gối còn run nhẹ nhưng vẫn lật đật ngó theo:
 
-Thiên đang định tiến tới đỡ tên này dậy thì liền phát hiện ngay chỗ Bảo Mập vấp té có một khối gì đó nhô lên, vô cùng ẩn nấp và khó thấy; nó được làm cùng màu với sàn nhà và ngụy trang vô cùng kỹ càng. Cậu không thèm tới đỡ tên mập mạp dậy nữa mà tiến đến xem xét chỗ nhô lên bất thường ấy. Thiên sờ vào thứ nhô lên khỏi nền nhà, cảm giác mát lạnh — đích thị là cảm giác chạm vào một khối kim loại. Đầu cậu lập tức thắc mắc tại sao giữa nền nhà của một căn phòng trong bệnh xá lại có một khối kim loại nhô ra gắn chặt vào nền. Thiên lục trong ba lô mình, lấy ra chiếc điện thoại và bật đèn flash lên để xem thật kỹ thứ này là gì; mặc dù lá phù ngoại vật hỗ trợ tạm mở âm dương nhãn có thể giúp cậu thấy rõ hơn phần nào trong bóng tối, nhưng cũng không thần kỳ tới mức có thể nhìn rõ ràng kỹ càng một vật nhỏ giữa đêm đen được.
+“Mà mày không sợ hay sao? Lúc nãy tao thấy mày giơ kiếm đứng chặn còn tính chiến với nó nữa kìa.”
 
-Thiên nhìn và ngắm nghía thật kỹ vật trước mặt, Bảo Mập cũng tò mò chạy lại xem. Đây chính là một khối kim loại màu đen, được gắn chặt trên nền nhà và phía trên đó còn có những biểu tượng, ký hiệu hoặc chữ viết rất kỳ lạ, có thể là chữ La-tinh cổ; nhưng thứ làm cậu cảm thấy vô cùng kỳ lạ và dè chừng chính là biểu tượng nằm trên đỉnh của khối này. Trên đỉnh khối kim loại có khắc biểu tượng ngôi sao năm cánh và ở giữa có một cái đầu dê, rất nổi bật.
+Thiên khựng lại nửa giây, nhìn sắc mặt còn xanh xao của thằng bạn rồi thở hắt ra:
 
-Thấy mặt Thiên bỗng hơi tái đi thì Bảo Mập liền thắc mắc hỏi:
+“Cũng sợ chứ. Nhưng không chiến thì hai đứa khó mà còn mạng rời khỏi đây, tới lúc đó sợ cũng vô ích. So với tụi nó, tao còn sợ mình biến thành mấy thứ đó hơn. Với lại,” cậu nhếch mép cười nhạt, “mang tiếng làm thầy pháp mà gặp ma quỷ lại sợ đến đứng chết trân chẳng làm được gì thì nhục lắm.”
 
-"Này Thiên, cái biểu tượng này có gì kì lạ à, thứ này là thứ gì?"
+Nghe xong câu nửa đùa nửa thật ấy, vai Bảo Mập thả lỏng hẳn. Hắn hít sâu một hơi, vỗ vỗ nhẹ hai bên má rồi lồm cồm đứng dậy phủi bụi đầu gối, bước tới đứng cạnh Thiên chứ không trốn sau tủ nữa.
 
-Thiên nhìn qua Bảo Mập và nói:
+“Nói cũng đúng, nằm bẹp ở đó lỡ bả đổi ý thì tao cũng chạy không kịp. Để tao phụ mày kiếm thử xem cái phòng này giấu thứ gì.”
 
-"Có lẽ chúng ta đã phát hiện ra gì đó không tầm thường rồi!!!"
+Cả hai tiếp tục rà soát kỹ từng ngóc ngách, mong tìm ra thứ đã khiến một con quỷ cấp Hồng Y như ả phải kiêng dè không dám bén mảng vào.
+
+Nói tới các cấp bậc, ma quỷ được chia tầng theo màu sắc biểu hiện. Âm hồn bình thường thường mang bóng hình trắng hoặc đen; đó là lý do dân gian hay kể chuyện ma nữ áo trắng, ma da đen thui từ đầu đến chân. Loại này khó lại gần và làm hại người sống, bởi dương khí con người khá mạnh, áp sát quá gần dễ khiến âm hồn bị tổn thương. Nếu tồn tại được và hấp thu âm khí, sát khí để tu luyện, chúng sẽ tiến lên cấp quỷ — bản chất vẫn là âm hồn nhưng âm khí nhiều hơn, ngưng thực được, đủ sức hù dọa và tác động tới con người.
+
+Tiếp tục tu luyện thêm, chúng sẽ đạt đến cấp Hồng Y Quỷ. Lúc này quỷ đã trở thành mối nguy hại chết người; âm khí và sát khí ngưng thực cực cao khiến màu sắc trên trang phục biến thành màu đỏ, hoặc với vài trường hợp đặc biệt thì chỉ đỏ một bộ phận nào đó — ví dụ như con nữ quỷ y tá ban nãy chỉ có đôi giày màu đỏ. Cao hơn nữa còn có quỷ áo tím, rồi theo thứ tự là Quỷ Tướng, Quỷ Vương và Quỷ Tiên. Những cấp bậc trên Hồng Y đều vô cùng lợi hại; mà thực tế với trình độ của Thiên lúc ấy, ngay cả đụng độ trực diện một con Hồng Y Quỷ thôi cũng khó thoát nổi.
+
+Hiểu rõ mối nguy hiểm đó nên Thiên càng tìm kỹ hơn. Hai đứa rà từ phía sau chiếc tủ thuốc đổ sập, soi gầm khung cửa, ngước nhìn trần bê tông ẩm mốc tìm lá bùa vàng hay gương bát quái nào còn treo sót lại, rồi gõ dọc từng mảng tường vôi mục nghe tiếng vọng rỗng hay đặc. Bảo Mập cứ đi theo sát gót Thiên, mắt đảo liên hồi ra cửa sợ bóng trắng bất ngờ quay lại, miệng lẩm bẩm khẽ như tự cổ vũ bản thân. Lục lọi một lúc lâu mà tay chỉ toàn dính bụi với mạng nhện, cả hai vẫn chẳng thấy thứ gì giống bùa chú hay pháp khí trừ tà cả.
+
+Bảo Mập chống hông thở phì phò, nhìn Thiên nói:
+
+“Thiên, mày có nhầm lẫn gì không chứ tao với mày tìm nãy giờ mà có thấy gì đâu?”
+
+“Chắc chắn phải có gì đó, chứ không dễ gì nữ quỷ ấy tha cho chúng ta,” Thiên phản bác, mắt vẫn dán xuống sàn nhà.
+
+“Có lẽ bọn quỷ đó sợ mập này nên không vào thôi,” Bảo Mập càu nhàu nửa đùa nửa thật để xua bớt nỗi sợ. “Tao nặng ký vậy đụng trúng chắc bả dội ngược ra luôn.”
+
+Nói dứt câu, hắn quay người định bước tiếp tìm phía bên kia thì mũi giày vấp phải thứ gì cứng ngắc dưới sàn. Một tiếng *cộp* vang lên; thân hình tròn trịa ngã dúi dụi, lăn lóc trên nền bụi.
+
+“Ú hu, ôi cái chân của ông! Thằng cha nào lại đặt cái vật gì vừa nặng vừa cứng giữa sàn thế kia!” Bảo Mập vừa ôm chân vừa chửi đổng.
+
+Thiên định tiến tới đỡ thằng bạn dậy thì phát hiện ngay chỗ Bảo Mập vấp ngã có một khối lạ nhô lên khỏi sàn xi măng, ẩn nấp cực kỳ khéo léo vì cùng màu với nền nhà. Cậu quên luôn chuyện đỡ tên mập dậy, bước vội tới quỳ một gối xuống xem xét. Gạt bớt lớp bụi vữa rồi sờ tay lên mặt khối vật thể, một cảm giác lạnh buốt, cứng và trơn truyền lên ngón tay — đích thị là kim loại. Đầu Thiên thoáng thắc mắc: tại sao giữa nền nhà phòng cấp cứu bệnh xá lại gắn chặt một khối kim loại ngụy trang kỹ càng đến vậy?
+
+Cậu kéo khóa ba lô, lấy chiếc điện thoại ra bật đèn flash soi kỹ xuống sàn; dù lá phù ngoại vật hỗ trợ tạm mở âm dương nhãn giúp nhìn rõ hơn phần nào trong bóng đêm, nhưng cũng không thần kỳ tới mức soi rõ từng nét khắc nhỏ giữa tối mịt như thế này được.
+
+Ánh sáng trắng vừa rọi xuống, Bảo Mập quên luôn đau chân, tò mò bò nhích lại sát bên vai Thiên để dòm theo. Hiện ra trước mắt hai đứa là một khối kim loại màu đen sậm được đúc gắn chặt vào nền xi măng, mép tiếp giáp phủ đầy bụi bẩn lâu năm như thể cố ý giấu kỹ dưới lớp sàn cũ. Phía trên thành khối còn có những ký hiệu, dòng chữ cổ rất kỳ lạ được khắc mảnh và sâu, thoạt nhìn giống chữ La-tinh cổ. Nhưng thứ khiến lòng Thiên chìm hẳn xuống và gai hết người lại nằm ở ngay mặt đỉnh phẳng lì của khối đen.
+
+Trên đỉnh khối kim loại có khắc nổi một biểu tượng sắc nét: ngôi sao năm cánh, và ngay chính giữa là một chiếc đầu lâu dê.
+
+Thấy sắc mặt Thiên bỗng hơi tái đi dưới ánh đèn, Bảo Mập tắt hẳn nụ cười cợt nhả, hỏi khẽ:
+
+“Này Thiên, cái biểu tượng này có gì kỳ lạ à? Thứ này là thứ gì vậy?”
+
+Thiên nhìn chậm qua Bảo Mập, giọng trầm hẳn lại:
+
+“Có lẽ chúng ta đã phát hiện ra gì đó không tầm thường rồi!!!”

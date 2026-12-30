@@ -2,7 +2,7 @@
 chapter: 24
 arc: "Hồi 2: Khu Phòng Học Cũ"
 word_count: 4927
-status: draft
+status: edited
 ---
 CHƯƠNG 24: Ấn Ký Phong Bì Đen
 

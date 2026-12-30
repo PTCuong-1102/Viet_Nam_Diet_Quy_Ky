@@ -2,7 +2,7 @@
 chapter: 23
 arc: "Hồi 2: Khu Phòng Học Cũ"
 word_count: 4869
-status: draft
+status: edited
 ---
 CHƯƠNG 23: Đêm Phá Trận Giếng Cổ
 

@@ -2,76 +2,144 @@
 chapter: 15
 arc: "Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị"
 source_docx: "_archive/original_docx/Bệnh Xá Kinh Dị/Chương 15_ Lịch Sử Đen Tối (2).docx"
-word_count: 2484
-status: draft_3rd_person
+word_count: 2706
+status: edited
 ---
 
 Chương 15: Lịch Sử Đen Tối (2)
 
-Biểu tượng ngôi sao năm cánh có đầu lâu dê ở giữa là một biểu tượng của Satanism, một hệ thống tôn giáo dựa trên sự thờ phụng Satan hoặc sự phản đối đạo Thiên Chúa. Biểu tượng này còn được gọi là Baphomet hoặc Pentagram ngược. Ngôi sao năm cánh biểu thị năm nguyên tố: không khí, lửa, nước, đất và linh hồn. Đầu lâu dê là biểu tượng của Satan, người được coi là vị thần của sự sống và sự tự do.
+Ánh đèn flash điện thoại chiếu thẳng xuống khối kim loại đen sì giữa nền phòng cấp cứu. Bề mặt lạnh toát bám bụi mỏng, nhưng đường khắc sâu ở đỉnh vẫn hiện rõ từng nét: một ngôi sao năm cánh vẽ ngược, chính giữa là cái đầu dê với cặp sừng cong.
 
-Biểu tượng này có nhiều ý nghĩa và bí ẩn khác nhau tùy thuộc vào nguồn gốc và cách sử dụng của nó. Một số người cho rằng nó là biểu tượng của sự xấu xa, sự phản bội và sự hủy diệt. Một số người khác lại cho rằng nó là biểu tượng của sự khôn ngoan, sự cân bằng và sự tự chủ.
+Bảo Mập nheo mắt nhìn sát lại, giọng hơi lạc đi:
 
-Biểu tượng này có một lịch sử rất lâu đời và phức tạp. Theo một số nguồn, biểu tượng này xuất hiện lần đầu tiên ở nền văn minh Lưỡng Hà vào khoảng 3000 năm trước Công nguyên. Hình ngôi sao năm cánh được dùng như một biểu tượng cho từ UB có nghĩa là góc, cạnh, căn phòng nhỏ, hang lỗ, hầm bẫy.
+“Thiên… tao thấy hình này quen lắm mà không nhớ tên. Nó là ký hiệu gì thế?”
 
-Sau đó, biểu tượng này được sử dụng bởi các nhà thiên văn học Hy Lạp và Babylon để biểu thị sự giao hội của Sao Kim với các chòm sao khác. Ngôi sao năm cánh cũng liên quan tới thần Vệ Nữ, thần của tình yêu và sắc đẹp.
+Thiên cúi thấp hơn, đầu ngón tay lướt sát mép rãnh khắc rồi khựng lại vì luồng lạnh chạy dọc sống lưng.
 
-Trong thời kỳ Trung Cổ, biểu tượng này được dùng bởi các nhà huyền bí và nhà giả kim để biểu thị năm nguyên tố: không khí, lửa, nước, đất và linh hồn. Ngôi sao năm cánh cũng được coi là một công cụ bảo vệ chống lại ma quỷ và ma thuật đen.
+“Ngôi sao năm cánh ngược này là Pentagram ngược,” cậu hạ giọng. “Còn cái đầu dê ở giữa là Baphomet. Bên phương Tây, người ta ghép hai thứ này lại để thờ quỷ Satan.”
 
-Trong thế kỷ 19 và 20, biểu tượng này được sử dụng bởi các tổ chức tôn giáo và chính trị khác nhau với những ý nghĩa khác nhau. Một số ví dụ là Giáo hội Mặc môn, Tân Ngoại giáo, Chủ nghĩa Satan, Học thuyết Thelema và Tôn giáo Baha'i.
+“Satan?” Bảo Mập nuốt nước bọt. “Giáo phái thờ quỷ trong mấy phim kinh dị nước ngoài ấy hả?”
 
-Đầu lâu dê ở giữa ngôi sao năm cánh là một biểu tượng của Baphomet, một sinh vật huyền bí có đầu dê và thân người. Baphomet được cho là biểu tượng của Satan hoặc sự kết hợp của thiện và ác. Baphomet được sử dụng bởi các tổ chức Chủ nghĩa Satan và Học thuyết Thelema để biểu thị sự phản đối đạo Thiên Chúa và sự tự do cá nhân.
+“Ừ,” Thiên gật đầu, lia mắt qua những ký tự ngoằn ngoèo bao quanh viền kim loại. “Mà khắc sâu xuống khối kim loại chôn cứng giữa sàn phòng cấp cứu thế này thì chắc chắn không phải trò đùa đâu.”
 
-Sau khi Thiên giải thích cho Bảo Mập xong về biểu tượng này thì cậu bạn mới ngạc nhiên thốt lên:
+Lặng đi vài giây, Bảo Mập chợt mở to mắt:
 
-"Nếu như thế thì không lẽ cái bệnh xá bỏ hoang này có dính dáng tới tà giáo sao?"
+“Nếu như thế thì không lẽ cái bệnh xá bỏ hoang này có dính dáng tới tà giáo sao?”
 
-Thiên nhìn Bảo Mập và gật, gật đầu. Lúc nãy khi thấy bố trí kỳ lạ của tòa bệnh xá này cậu cũng thấy hơi nghi ngờ rồi: không có bất cứ lý do gì mà một công trình của Pháp lại có thể được xây dựng kiểu như này được, mọi thứ đều dính tới con số 13 — con số tượng trưng cho những điều xui xẻo và xấu xa theo văn hóa phương Tây. Bây giờ phát hiện ra thêm những dấu tích của đầu lâu dê và ngôi sao năm cánh nữa, thì sơ bộ có thể xác định nơi đây đã từng là nơi tập kết của những người tôn thờ quỷ Satan. Nhưng điều vẫn còn chưa sáng tỏ ở đây là thực dân Pháp và những hội tôn thờ Satan của bọn chúng muốn làm gì tại đây, tại đất nước Việt Nam này? Bọn chúng chắc chắn đã thất bại, như cách bọn chúng thua trong tay quân đội nhân dân ta trước đây, nhưng những hậu quả mà chúng để lại thì vô cùng. Điều đặt ra ở đây là bọn chúng đã làm gì tại đây và hậu quả mà bọn chúng đã gây ra sau khi thất bại là gì?
+Thiên nhìn bạn, gật đầu lần nữa. Ngay từ lúc thấy cách bố trí kỳ quái của tòa nhà, cậu đã thấy gợn nghi ngờ rồi. Chẳng có lý do gì một công trình thời Pháp lại bị dựng theo kiểu mọi ngóc ngách đều bám dính lấy con số 13 — con số tượng trưng cho xui xẻo và ác ý theo quan niệm phương Tây.
 
-Trong lúc Thiên đang suy nghĩ thì Bảo Mập cũng tò mò sờ soạng lên vật thể kim loại đang nhô lên khỏi sàn kia, và không biết đang nghĩ gì mà hắn lại nhấn nó xuống. Và bất ngờ, nó xuống thật. Dưới sự sững sờ của cả Thiên và Bảo, nền nhà xung quanh vang lên những tiếng lạch cạch, lạch cạch dường như là của các bánh răng đang chuyển động. Xung quanh hai đứa đột nhiên xuất hiện một cái rãnh tròn bao bọc lấy chỗ đứng; sàn nhà bỗng rung rinh, chuyển động khiến cho cả hai phải dùng cả tứ chi mà bám chặt vào nền nhà. Rồi Thiên với Bảo Mập dần dần được hạ xuống một cách từ từ, từ từ. Lúc này cậu mới nhận ra khối kim loại nhô lên kia chính là một cơ quan, hay nói cách khác là một công tắc để khởi động — và khởi động thứ gì ư? Có lẽ chính là một hệ thống thang máy bằng ròng rọc dẫn xuống phía bên dưới lòng đất. Vậy bên dưới đó là thứ gì đây?
+Giờ lại lộ thêm dấu ấn Baphomet cùng ngôi sao năm cánh ngược ngay trong căn phòng mà con nữ y tá vô diện kia nhất quyết không dám đặt chân vào. Sơ bộ có thể khẳng định nơi này từng là tụ điểm của những kẻ tôn thờ quỷ Satan.
 
-Không để Thiên đợi quá lâu thì cuối cùng nó cũng dừng lại; tiếng kêu của những chiếc bánh răng và dây xích rỉ sét im bặt, và trước mắt cậu với Bảo Mập là một không gian tối đen như mực. Dù cho có âm dương nhãn đang tạm mở nhờ lá phù ngoại vật hỗ trợ, Thiên cũng không thể nào nhìn rõ xung quanh được. Cậu bật lại đèn flash điện thoại lên và soi rọi bốn phía: đây chính là một mật thất, có bàn ghế, các kệ sách, rất nhiều công cụ được bày biện ở đây. Thiên nhìn thấy cách bố trí này giống như một phòng họp hay căn cứ của một tổ chức ngầm nào đó mà cậu từng xem trong phim. Nhưng nó không theo kiểu hiện đại nhiều thiết bị tương lai như trên màn ảnh mà theo kiểu cổ điển châu Âu thời Thế chiến thứ hai. Có vẻ như tòa bệnh xá này có ý nghĩa sâu xa hơn là những gì cậu nghĩ. Thiên với Bảo Mập bước vào bên trong.
+Chỉ còn một điều chưa sáng tỏ: thực dân Pháp và hội thờ Satan kia muốn làm gì tại Việt Nam? Chúng chắc chắn đã thất bại như cách thua dưới tay quân đội nhân dân ta năm xưa, nhưng di họa còn sót lại sau bức tường rêu mốc này thì không thể xem thường.
 
-Bên trong này như đã nói là một căn phòng có không gian không quá lớn cũng không quá nhỏ, đủ để diễn ra những buổi họp kín của vài người. Ở giữa căn phòng có một chiếc bàn to hình Oval, xung quanh đặt năm chiếc ghế; trên mặt bàn lại khắc biểu tượng ngôi sao năm cánh và đầu lâu dê ở giữa. Điều làm Thiên chú ý là năm chiếc ghế xung quanh đều trùng khớp ngay vị trí năm cánh sao trên bàn. Điều này cho thấy những kẻ ở đây khá là quy cách và lễ nghi.
+Mùi thuốc sát trùng ngoài hành lang vẫn thoang thoảng chưa tan hẳn, như nhắc khéo mối nguy bên ngoài chưa hề rời đi. Thiên đang mải chắp nối manh mối trong đầu thì chợt nghe tiếng “cạch” khe khẽ sát bên chân.
 
-Phía sau khu bàn họp này lại có một khu bàn làm việc, có lẽ là bàn làm việc của chỉ huy hoặc đại loại vậy; có lẽ sẽ tìm được gì đó giá trị tại đây. Thiên bước tới bên chỗ bàn làm việc. Bên góc này được bố trí khá gọn gàng; trên bàn và rất nhiều nơi bụi đã phủ những lớp rất dày, chứng tỏ đã rất lâu rồi không ai đặt chân đến nơi này. Cậu bắt đầu lục lọi xem có thứ gì hữu ích trong đây không. Trên chiếc bàn làm việc, Thiên tìm thấy hai chiếc hộc tủ; có lẽ có thứ đáng giá trong này. Cậu kéo chúng ra nhưng khá cứng, chắc vì đã lâu rồi nên các khớp hộc tủ cũng bị rỉ sét. Thiên kéo hết sức bình sinh thì — ầm — hai chiếc hộc bật ra, kèm theo cơ số bụi khiến cậu cùng Bảo Mập đang đứng gần đó đều phải ho "khụ, khụ…" vài cái.
+Cậu giật mình ngoảnh lại. Bảo Mập đang ngồi chồm hổm sờ soạng lên phần đỉnh gồ ghề của khối kim loại, rồi ngứa tay ấn mạnh xuống.
 
-Sau khi bụi tan bớt, Thiên phát hiện được một số thứ: trong ngăn hộc đầu tiên cậu tìm được một cuốn sổ, trông có vẻ là nhật ký — cái này có lẽ sẽ hữu ích; thứ hai cậu còn tìm được một chùm chìa khóa, chắc là chìa khóa của nơi này; còn lại thì là những thứ không quá giá trị. Chỉ có một vật nữa cũng làm cậu khá để ý, chính là một con dao găm. Nhưng đó không phải những con dao thường thấy ở khu vực châu Á; chính xác mà nói có lẽ là một con dao kiểu Tây Âu, có hình dạng uốn lượn như một con rắn, hai lưỡi dao dù nhiều năm phủ bụi vẫn rất sắc bén. Trên lưỡi dao có khắc những biểu tượng rất lạ, có thể là chữ La-tinh cổ; Thiên đoán có thể là một bài chú hoặc một bài cầu nguyện nào đó giúp con dao mang pháp lực của dòng chữ khắc trên lưỡi. Ở phương Đông cũng có sử dụng biện pháp này, nhưng có vẻ như phương pháp khai quang được dùng phổ biến hơn; vả lại khái niệm khai quang của các đạo cũng khác nhau, đối với đạo gia và các môn phái tu hành khác thì thường họ hay gọi là tế luyện hơn.
+Và nó lún xuống thật.
 
-Quay lại chuyện chính thì Thiên vẫn đang cầm con dao trên tay săm soi; các đặc điểm trên thân nó đều vô cùng đáng giá để tham khảo, với lại trong tình cảnh này thì con dao này có lẽ sẽ có tác dụng. Cậu cất con dao vào trong túi đeo lưng, lúc này mới cầm cuốn nhật ký và săm soi kỹ xem bên trong viết thứ gì. Nhật ký được viết bằng tiếng Pháp — chắc chắn là của một người Pháp rồi, và còn được cất ở đây thì chắc hẳn người này giữ vị trí khá quan trọng tại nơi này. Nhưng điều Thiên quan tâm bây giờ là cậu không biết tiếng Pháp, vậy hiện nay làm sao mà đọc được đây?
+Cả hai chết trân. Khối kim loại trượt êm vào hốc đá như vừa nhả lẫy khóa. Nền xi măng dưới chân rung bần bật; từ sâu trong vách tường vang lên chuỗi tiếng lạch cạch, kin kít nặng nề của hàng loạt bánh răng sắt va vào nhau sau nhiều thập kỷ im lìm.
 
-"Haizzzz…" — Thiên thở dài.
+Một rãnh tròn chạy quanh chỗ đứng của hai đứa khẽ tách ra, phả lên làn gió lạnh tanh kèm bụi vôi mù mịt. Sàn bê tông sụt nhẹ xuống một nấc khiến Thiên phải tì tay bám chặt nền đất; Bảo Mập nằm bẹp luôn xuống gạch lạnh, dang cả tứ chi bám lấy mặt sàn hét khẽ:
 
-Thấy thế, Bảo Mập bên cạnh liền lên tiếng hỏi:
+“Má ơi! Mày… đừng nói sàn sập nha Thiên!”
 
-"Sao thế, bên trong cuốn sổ cũ kĩ này có gì mà mày lại thở dài thế?"
+“Im mồm bám chặt vào!” Thiên quát nhỏ, mắt dõi theo viền rãnh tròn đang trượt dần lên cao trên đầu.
 
-"Trong này toàn tiếng Pháp, tao lại không biết loại tiếng này, phải chi tiếng Anh thì hay biết mấy." — Thiên trả lời.
+Thứ này không phải sập. Nhìn cách nền nhà hạ đều đặn kèm tiếng dây xích rỉ sét nghiến vào ròng rọc chói tai, cậu hiểu ra ngay: khối kim loại kia chính là công tắc khởi động một hệ thống thang máy ròng rọc dẫn thẳng xuống dưới lòng đất.
 
-"Tiếng Pháp sao, tao biết này." — Bảo Mập nói.
+Trong bóng tối đặc quánh và tiếng sắt cọ ken két chực đứt gãy, từng giây kéo dài như cả phút. Bụi vôi rơi lả tả từ khe hở phía trên xuống cổ áo; hơi ẩm mặn chát lẫn mùi rỉ sắt phả ngược thẳng lên mặt. Thiên một tay ghì chặt thanh kiếm đồng tiền mượn của ông nội, tay kia giơ điện thoại giữ cho quầng sáng yếu ớt khỏi tắt phụt. Cậu nơm nớp sợ sợi xích rỉ trên kia bất ngờ đứt phựt, hoặc bên dưới đang chực sẵn thứ gì còn đáng sợ hơn con quỷ áo trắng. Bảo Mập nằm sát bên thở hồng hộc, ngón tay bấu chặt tới trắng bệch vào kẽ gạch.
 
-Thiên ngạc nhiên, tỏ vẻ mặt không quá tin tưởng. Việc này cũng không thể trách cậu được vì hiện tại nền giáo dục Việt Nam không còn coi trọng tiếng Pháp như khi xưa nữa; có thể thời cha mẹ còn có chứ hiện tại chương trình học phổ thông hoàn toàn không còn học tiếng Pháp nữa, cho nên học sinh cấp hai, cấp ba mà biết tiếng Pháp ở Việt Nam phải nói vô cùng hiếm thấy.
+Không lâu sau, sàn tròn giật nhẹ một cái rồi dừng hẳn. Tiếng bánh răng im bặt, trả lại khoảng lặng nặng trịch đến ù tai.
 
-Thấy Thiên không tin, Bảo Mập liền không nói nhiều mà cầm luôn cuốn nhật ký và đọc lên:
+Trước mắt hai đứa là khoảng tối đen như mực. Dù mắt Thiên đang tạm mở âm dương nhãn nhờ lá phù ngoại vật của ông nội, tầm nhìn trong cái hố bịt kín không kẽ sáng vẫn mù mịt. Cậu quét đèn flash điện thoại bốn phía.
 
-"Ngày 21 tháng 4 năm 1940, tôi được cao tầng của giáo phái bên trong quân ngũ giao nhiệm vụ tới nơi này bắt đầu truyền đạo trong bí mật, hiện nay tình hình chiến sự vô cùng khẩn cấp, không được để lộ ra một chút phong phanh vì rất dễ dàng gây ra náo loạn dẫn đến sự xuất thủ của bọn giáo đình."
+Luồng sáng trắng cắt ngang màn bụi, soi rõ những mảng tường dày phủ rêu khô. Một thứ mùi đặc trưng ập thẳng vào mũi Thiên: ẩm mốc tích tụ hàng chục năm, trộn lẫn mùi giấy mục, rỉ sắt và thoang thoảng chút tanh nồng như đồng xu cũ gỉ máu.
 
-"Ngày 01 tháng 05 năm 1940, tôi vừa nhận được một mệnh lệnh vô cùng quan trọng từ giáo phái. Họ ra lệnh muốn thí nghiệm triệu hồi ngài lên để thêm sức đối kháng với quân kháng chiến, tôi rất hưng phấn khi chính mình là một trong những thành viên chỉ huy của nhiệm vụ lần này."
+Đây là một mật thất ngầm.
 
-Thiên trầm ngâm: nếu như đúng như những gì Bảo Mập đọc lên từ cuốn nhật ký thì nơi này đúng là một tụ điểm của bọn tà giáo châu Âu ở đây vào những năm cuối thời chống Pháp. Như vậy thì những điều kỳ lạ trong kiến trúc nơi đây đều trở nên hợp lý hơn rất nhiều, và cũng theo như nhật ký thì người này còn nhận nhiệm vụ của cao tầng là làm những thí nghiệm tâm linh để chống lại bộ đội ta. Nếu thế thì bệnh xá này cũng quá kinh khủng đi.
+Trên vách đặt kệ sách gỗ cao sát trần và vài giá treo đồ nghề bám kín mạng nhện. Kiến trúc bên trong gợi cảm giác căn cứ họp kín của một tổ chức bí mật trong phim, nhưng chẳng mang nét hiện đại nào mà cổ điển đặc sệt châu Âu thời Thế chiến thứ hai — từ những chiếc chụp đèn sắt đã hoen gỉ, bản lề đồng sẫm màu cho tới mùi gỗ ẩm bốc lên ngai ngái mỗi khi luồng sáng quét qua.
 
-Lúc này Bảo Mập đọc tiếp:
+Bảo Mập lúc này mới dám nhổm dậy, run rẩy hỏi:
 
-"Ngày 20 tháng 10 năm 1942, ngày hôm nay đã có tiến triển, ngài đã vào được thân xác của con đàn bà đó, sức lực của ngài quá kinh khủng, có lẽ việc thành công chỉ cách một bước."
+“Tới… tới đáy rồi hả? Dưới này lạnh quá…”
 
-Cả Thiên và Bảo Mập đều hồi hộp: bọn họ khi đó rốt cuộc đã làm ra cái thứ gì? Bảo Mập tiếp tục dịch và đọc, còn Thiên ngồi đó chăm chú nghe. Tiếp đến, hai đứa đã biết được một chuyện vô cùng kinh khủng từng xảy ra nơi này.
+“Đi sát sau lưng tao,” Thiên đáp gọn rồi bước khỏi mặt sàn tròn vào trong hầm.
 
-Để tóm tắt thì bệnh xá này vào những năm đó được người Pháp xây lên với mục đích chữa cho bệnh binh và những người có tiền trong vùng thời đó, nhưng có tà giáo thờ quỷ đã nhúng tay vào nên bệnh xá mới được dựng ở một nơi hoang vắng chứ không xây gần khu dân cư và các tuyến đường chính. Bề ngoài ở đây vẫn mang nhiệm vụ chữa trị cho thương binh và người bệnh, nhưng sâu bên trong họ lại thực hiện những thí nghiệm liên quan đến tâm linh vô cùng kinh khủng.
+Không gian mật thất không quá rộng cũng chẳng quá hẹp, đủ cho vài người họp kín tránh tai mắt bên ngoài. Giữa gian hầm là chiếc bàn gỗ lớn hình bầu dục, mặt gỗ sẫm màu thời gian nhưng vẫn hằn rõ vết khắc ngôi sao năm cánh ngược và đầu dê ở chính tâm.
 
-Việc tư bản Pháp đang thua trong các cuộc chiến tranh quá rõ ràng. Và để cứu vãn tình thế, họ muốn mặt trận tâm linh cũng tham chiến; lựa chọn tốt nhất chính là ma quỷ và tà giáo, thế là thí nghiệm này được triển khai xuống các nước thuộc địa một cách bí mật. Và nơi đây cũng chỉ là một trong những trụ sở của dự án thí nghiệm tâm linh đó thôi.
+Xung quanh bày ngay ngắn năm chiếc ghế lưng cao đã bong tróc véc-ni. Thiên lia đèn một vòng rồi nhíu mày: mỗi chiếc ghế đều đặt khớp đúng vị trí năm đỉnh nhọn của ngôi sao trên mặt bàn, khoảng cách đều tăm tắp như được đo đạc kỹ càng. Kể cả giữa hầm tối dưới lòng đất, những kẻ từng ngồi đây vẫn giữ quy cách và lễ nghi hết sức chặt chẽ.
 
-Nhưng không biết vô tình hay cố ý, cuốn sổ chỉ ghi lại sơ lược chứ không ghi chi tiết bọn họ muốn làm gì, có thất bại hay không, rốt cuộc họ đã tạo ra thứ gì, và thứ gì đang bị khóa lại sau chiếc cửa sắt lớn ở tầng hai — cũng như những con quỷ y tá vô diện lại là thứ gì? Đầu Thiên lúc này hiện ra một đống lớn câu hỏi. Những thứ này, cậu nghĩ đối với mình và Bảo Mập bây giờ có lẽ là quá sức.
+Phía sau bàn họp là chiếc bàn làm việc cỡ lớn, bày trí gọn gàng hơn — trông giống bàn của người chỉ huy. Cạnh nghiên mực khô và vài tập giấy ố vàng, lớp bụi xám phủ dày hàng phân, chứng tỏ suốt mấy chục năm qua chưa ai đặt chân tới.
 
-Thiên quay sang nói với Bảo Mập:
+Thiên bước tới, đặt thanh kiếm đồng tiền ngang mép bàn rồi nhìn xuống hai chiếc hộc tủ gỗ bên hông. Cậu nắm tay kéo sắt gỉ nâu ghì thử nhưng cả hai kẹt cứng. Mím môi tì đầu gối lên thành bàn, cậu dồn hết sức bình sinh kéo giật mạnh.
 
-"Chúng ta nhanh rời khỏi nơi này, ở đây quá nguy hiểm."
+Ầm!
+
+Khớp sắt bật tung trong tiếng gỗ cọ khô khốc. Một đám bụi mù bốc thẳng lên mặt khiến Thiên lẫn Bảo Mập sặc sụa quay đi, ho “khụ, khụ…” mấy tiếng mới định thần lại.
+
+Chờ bụi lắng bớt, Thiên cúi xuống soi đèn kỹ từng ngăn.
+
+Ngăn thứ nhất có một cuốn sổ bìa cứng tróc gáy, giấy vàng nâu giống nhật ký cũ, kế bên là chùm chìa khóa sắt đen sì dính cặn rỉ — hẳn dùng để mở các cửa phòng phía trên hoặc khóa ngầm quanh đây. Còn lại chỉ là ít giấy mục và vài lọ thủy tinh rỗng chẳng đáng giá.
+
+Ánh đèn quét sang ngăn thứ hai thì mắt Thiên khựng lại: nằm gọn trên lớp vải lót mủn là một con dao găm.
+
+Khác hẳn kiểu dao kiếm châu Á cậu từng thấy trong sách đạo gia, con dao này mang dáng dấp Tây Âu. Lưỡi dài hơn gang tay, uốn lượn như thân rắn đang trườn. Dù vùi dưới bụi dày nhiều năm, cả hai mặt lưỡi vẫn ánh sắc lạnh và bén ngọt, hầu như không sứt mẻ.
+
+Thiên xoay nhẹ con dao dưới đèn. Dọc sống lưỡi chi chít ký tự nhỏ li ti giống chữ La-tinh cổ; trọng lượng thép đầm chắc khác hẳn dao thường, còn hơi lạnh âm ỉ truyền từ chuôi kim loại qua lòng bàn tay khiến cậu khẽ rùng mình. Ánh đèn hắt lên đường cong thân rắn ánh ra vẻ sắc lạnh khó tả.
+
+“Đẹp ghê mà nhìn hơi rợn,” Bảo Mập thò đầu ngó. “Đồ lưu niệm của mấy lão Tây hả?”
+
+“Không giống đồ chơi đâu,” Thiên khẽ đáp. Cậu đoán đó là một bài chú hoặc lời cầu nguyện khắc lên thép giúp con dao mang pháp lực. Phương Đông cũng có cách tương tự nhưng hay dùng khai quang hơn — với đạo gia và các phái tu hành thì thường gọi là tế luyện.
+
+Dù chưa rõ công dụng thật sự, trong tình cảnh này giữ lại món binh khí sắc bén ấy vẫn hơn bỏ mặc. Thiên lau sơ lớp bụi rồi cất con dao cùng chùm chìa khóa vào ba lô đeo chéo.
+
+Xong xuôi, cậu mới cầm cuốn sổ bìa cứng lên, cẩn thận lật từng trang giấy giòn rụm sợ làm rách góc. Mùi giấy mốc xộc thẳng lên mũi nồng hẳn; nét mực xanh đen phai nhạt loang lổ vì ẩm nhưng vẫn đọc rõ từng dòng chữ nghiêng nối liền nhau.
+
+Toàn bộ viết bằng tiếng Pháp. Chủ nhân cuốn sổ chắc chắn là người Pháp giữ vị trí quan trọng nơi đây, ngặt nỗi Thiên xoay ngang xoay dọc, nheo mắt nhìn kỹ một hồi vẫn chẳng hiểu nổi chữ nào.
+
+“Haizzzz…” — Thiên thở dài, gãi đầu bất lực.
+
+Thấy thế, Bảo Mập ghé sát vai hỏi:
+
+“Sao thế, bên trong cuốn sổ cũ kỹ này có gì mà mày lại thở dài thế?”
+
+“Trong này toàn tiếng Pháp, tao lại không biết loại tiếng này, phải chi tiếng Anh thì hay biết mấy.” Thiên đáp giọng ỉu xìu.
+
+“Tiếng Pháp sao, tao biết này.” Bảo Mập nói tỉnh bơ.
+
+Thiên quay phắt sang nhìn bạn, vẻ ngờ vực. Hiện tại chương trình phổ thông Việt Nam chẳng còn chuộng tiếng Pháp như thời cha mẹ ông bà nữa; học sinh cấp hai, cấp ba đọc hiểu được tiếng Pháp hiếm vô cùng.
+
+Thấy Thiên không tin, Bảo Mập chẳng đôi co mà rút thẳng cuốn nhật ký, ngồi xuống ghế sát bàn chỉ huy rồi kéo đèn điện thoại gần lại mặt giấy. Hắn lật vài trang đầu, nhẩm khẽ những dòng chữ mờ rồi đọc chậm rãi thành tiếng:
+
+“Ngày 21 tháng 4 năm 1940, tôi được cao tầng của giáo phái bên trong quân ngũ giao nhiệm vụ tới nơi này bắt đầu truyền đạo trong bí mật, hiện nay tình hình chiến sự vô cùng khẩn cấp, không được để lộ ra một chút phong phanh vì rất dễ dàng gây ra náo loạn dẫn đến sự xuất thủ của bọn giáo đình.”
+
+Dứt đoạn, căn hầm lạnh buốt như tĩnh mịch hơn. Bảo Mập nuốt khan, cẩn thận lật trang tiếp — giấy giòn kêu rột nhẹ — rồi đọc tiếp:
+
+“Ngày 01 tháng 05 năm 1940, tôi vừa nhận được một mệnh lệnh vô cùng quan trọng từ giáo phái. Họ ra lệnh muốn thí nghiệm triệu hồi ngài lên để thêm sức đối kháng với quân kháng chiến, tôi rất hưng phấn khi chính mình là một trong những thành viên chỉ huy của nhiệm vụ lần này.”
+
+Sống lưng Thiên lạnh hẳn. Từng mảnh ghép rời rạc bắt đầu khớp lại: bệnh xá hoang phế này đích thị từng là tụ điểm của một nhánh tà giáo châu Âu cài trong quân đội Pháp thời Thế chiến thứ hai. Kiến trúc số 13, mật thất dưới phòng cấp cứu, bàn họp khắc Baphomet — tất cả đều sáng tỏ đến rợn người. Chúng làm thí nghiệm tâm linh ngay tại đây để chống lại bộ đội ta.
+
+Ngón tay Bảo Mập hơi run khi lướt tới một mốc ngày cách hơn hai năm sau. Hắn hít sâu rồi dịch nhỏ giọng:
+
+“Ngày 20 tháng 10 năm 1942, ngày hôm nay đã có tiến triển, ngài đã vào được thân xác của con đàn bà đó, sức lực của ngài quá kinh khủng, có lẽ việc thành công chỉ cách một bước.”
+
+Cả Thiên lẫn Bảo Mập đồng loạt nín thở. Giọng đọc dội khẽ vào bốn vách tường ẩm mốc, ngỡ như có bóng người thứ ba đang lặng lẽ nghe lén ngay sau lưng. Trong ánh đèn điện thoại chập chờn, khuôn mặt bầu bĩnh của Bảo Mập tái đi hẳn một tầng, còn bàn tay Thiên tì lên mép bàn gỗ lạnh toát cũng bất giác siết lại.
+
+Rốt cuộc năm 1942, chúng đã triệu hồi thứ gì vào thân xác người phụ nữ ấy? Giữa không gian đặc mùi đồng gỉ và giấy mục, câu hỏi đó lơ lửng nặng trĩu mà chẳng ai dám bật thành tiếng.
+
+Bảo Mập căng mắt rà tiếp các dòng chữ phía sau, vừa nhẩm dịch vừa kể lại; Thiên ngồi sát bên chăm chú lắng nghe không bỏ sót chi tiết nào.
+
+Qua những trang ghi chép chắp vá cuối cùng, lịch sử đen tối của bệnh xá dần hiện rõ. Thời đó người Pháp xây nơi này dưới danh nghĩa chữa cho thương binh và gia đình giàu có trong vùng, nhưng vì tà giáo thờ quỷ nhúng tay ngay từ đầu nên mới dựng tận nơi hoang vắng tách biệt khu dân cư và đường lớn. Bề ngoài vẫn là thuốc men cứu người, bên trong lại che giấu các thí nghiệm tâm linh kinh khủng.
+
+Khi thất bại trên chiến trường ngày càng rõ ràng, thực dân Pháp điên cuồng muốn mặt trận tâm linh tham chiến bằng ma quỷ và tà giáo. Dự án bí mật đó được triển khai xuống nhiều thuộc địa, và căn bệnh xá Đắk Lắk này chỉ là một trong số những trụ sở của chúng.
+
+Nhưng chẳng rõ cố tình hay vội vã bỏ đi, cuốn sổ dừng khá lấp lửng. Nó chỉ ghi sơ lược chứ không nói rõ chúng làm nghi thức gì, thất bại ra sao, và thứ tạo ra hiện đang ở đâu.
+
+Trong đầu Thiên lại chất chồng câu hỏi: thứ gì bị khóa sau cánh cửa sắt lớn tầng hai? Con quỷ nữ y tá vô diện đi giày đỏ kia liệu có bắt nguồn từ thí nghiệm năm 1942?
+
+Hơi lạnh dưới hầm càng lúc càng bò ngược lên cổ chân, hút cạn sức ấm còn sót lại. Thiên liếc màn hình điện thoại đã báo vạch pin yếu đỏ rực rồi siết nhẹ quai ba lô đeo chéo có con dao găm Tây Âu bên trong. Chuyện chôn dưới đây vượt quá tầm sức của hai đứa học sinh lớp chín vừa nghỉ hè như cậu và Bảo Mập rồi; ở lại thêm một phút nào chỉ thêm chuốc họa phút ấy.
+
+Cậu gấp nhanh cuốn nhật ký cất vào ba lô, nhặt luôn thanh kiếm đồng tiền đặt ngang mép bàn giắt gọn lại, rồi quay sang Bảo Mập nói dứt khoát:
+
+“Chúng ta nhanh rời khỏi nơi này, ở đây quá nguy hiểm.”
