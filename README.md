@@ -4,7 +4,7 @@
 
 ![Thể loại](https://img.shields.io/badge/Th%E1%BB%83%20lo%E1%BA%A1i-Linh%20d%E1%BB%8B%20d%C3%A2n%20gian%20%C2%B7%20H%E1%BB%8Dc%20%C4%91%C6%B0%E1%BB%9Dng-8B0000?style=flat-square)
 ![Tiến độ](https://img.shields.io/badge/Ti%E1%BA%BFn%20%C4%91%E1%BB%99-27%20ch%C6%B0%C6%A1ng-2C3E50?style=flat-square)
-![Số từ](https://img.shields.io/badge/T%E1%BB%95ng%20s%E1%BB%91%20t%E1%BB%AB-103.932%20t%E1%BB%AB-1F6F8B?style=flat-square)
+![Số từ](https://img.shields.io/badge/T%E1%BB%95ng%20s%E1%BB%91%20t%E1%BB%AB-103.926%20t%E1%BB%AB-1F6F8B?style=flat-square)
 ![Ngôi kể](https://img.shields.io/badge/Ng%C3%B4i%20k%E1%BB%83-Ng%C3%B4i%20th%E1%BB%A9%20ba%20h%E1%BA%A1n%20ch%E1%BA%BF-4A5568?style=flat-square)
 ![Trạng thái](https://img.shields.io/badge/Tr%E1%BA%A1ng%20th%C3%A1i-%C4%90ang%20s%C3%A1ng%20t%C3%A1c%20%C2%B7%20H%E1%BB%93i%203%20(Ch%2025%E2%80%9327)-2E7D32?style=flat-square)
 
@@ -22,7 +22,7 @@ Từ những tiệm quan tài, đường mòn qua thôn cách ly thời thuộc 
 | **Thể loại** | Linh dị dân gian Việt Nam · Học đường · Đạo thuật / Phong thủy đô thị |
 | **Bối cảnh** | Quy Nhơn, Gia Lai, Đà Lạt, Đắk Lắk, Làng Đại học Thủ Đức (ĐHQG TP.HCM) (Việt Nam hiện đại, đầu thập niên 2020) |
 | **Ngôi kể** | Ngôi thứ ba hạn chế (điểm nhìn theo Phan Quốc Thiên) |
-| **Quy mô hiện tại** | 27 chương · **103.932 từ** |
+| **Quy mô hiện tại** | 27 chương · **103.926 từ** |
 | **Hồi hiện tại** | Đang sáng tác · **Hồi 3 (Phòng 404 & Bố Cục Ký Túc Xá)** |
 
 ---
@@ -35,9 +35,9 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | :--- | :---: | :---: | :---: | :--- |
 | **Hồi 1: Căn Nhà Hung Trạch Chết Chóc** | Ch 1–9 | 9 | 38.069 | Đã biên tập |
 | **Hồi Ngoại: Hồi Ức — Bệnh Xá Kinh Dị** | Ch 10–16 | 7 | 18.758 | Đã biên tập |
-| **Hồi 2: Khu Phòng Học Cũ** | Ch 17–24 | 8 | 31.508 | Hoàn thành |
+| **Hồi 2: Khu Phòng Học Cũ** | Ch 17–24 | 8 | 31.502 | Hoàn thành |
 | **Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá** | Ch 25–27 | 3 | 15.597 | Đang sáng tác |
-| **Tổng cộng** | **Ch 1–27** | **27** | **103.932** | **Đang viết Hồi 3 (Ch 28+)** |
+| **Tổng cộng** | **Ch 1–27** | **27** | **103.926** | **Đang viết Hồi 3 (Ch 28+)** |
 
 <details>
 <summary><strong>Xem danh sách chi tiết 27 chương (Bản thảo & Dàn ý)</strong></summary>
@@ -68,7 +68,7 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | 15 | Chương 15: Lịch Sử Đen Tối (2) | 2.706 | [ch15_draft.md](02_drafts/ch15_draft.md) | [ch15_beats.md](01_outline/ch15_beats.md) |
 | 16 | Chương 16: Lối thoát | 2.581 | [ch16_draft.md](02_drafts/ch16_draft.md) | [ch16_beats.md](01_outline/ch16_beats.md) |
 
-### Hồi 2: Khu Phòng Học Cũ (31.508 từ)
+### Hồi 2: Khu Phòng Học Cũ (31.502 từ)
 
 | Chương | Tên chương | Số từ | Bản thảo | Dàn ý |
 | :---: | :--- | :---: | :---: | :---: |
@@ -76,10 +76,10 @@ Số từ được thống kê trực tiếp từ trường `word_count` của t
 | 18 | Chương 18: Xác Chết Lửng Lơ Dưới Ánh Trăng Chết Chóc | 2.827 | [ch18_draft.md](02_drafts/ch18_draft.md) | [ch18_beats.md](01_outline/ch18_beats.md) |
 | 19 | Chương 19: Tử Thần Gõ Cửa | 2.627 | [ch19_draft.md](02_drafts/ch19_draft.md) | [ch19_beats.md](01_outline/ch19_beats.md) |
 | 20 | Chương 20: Dấu Vết Trên Lầu Bốn | 4.260 | [ch20_draft.md](02_drafts/ch20_draft.md) | [ch20_beats.md](01_outline/ch20_beats.md) |
-| 21 | Chương 21: Tịnh Sát Xuất Vỏ | 4.380 | [ch21_draft.md](02_drafts/ch21_draft.md) | [ch21_beats.md](01_outline/ch21_beats.md) |
+| 21 | Chương 21: Tịnh Sát Xuất Vỏ | 4.382 | [ch21_draft.md](02_drafts/ch21_draft.md) | [ch21_beats.md](01_outline/ch21_beats.md) |
 | 22 | Chương 22: Di Vật Dưới Miệng Giếng | 4.845 | [ch22_draft.md](02_drafts/ch22_draft.md) | [ch22_beats.md](01_outline/ch22_beats.md) |
 | 23 | Chương 23: Đêm Phá Trận Giếng Cổ | 4.869 | [ch23_draft.md](02_drafts/ch23_draft.md) | [ch23_beats.md](01_outline/ch23_beats.md) |
-| 24 | Chương 24: Ấn Ký Phong Bì Đen | 4.927 | [ch24_draft.md](02_drafts/ch24_draft.md) | [ch24_beats.md](01_outline/ch24_beats.md) |
+| 24 | Chương 24: Ấn Ký Phong Bì Đen | 4.919 | [ch24_draft.md](02_drafts/ch24_draft.md) | [ch24_beats.md](01_outline/ch24_beats.md) |
 
 ### Hồi 3: Phòng 404 & Bố Cục Ký Túc Xá (15.597 từ)
 

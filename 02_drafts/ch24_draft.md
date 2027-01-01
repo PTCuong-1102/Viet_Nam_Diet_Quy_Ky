@@ -1,7 +1,7 @@
 ---
 chapter: 24
 arc: "Hồi 2: Khu Phòng Học Cũ"
-word_count: 4927
+word_count: 4919
 status: edited
 ---
 CHƯƠNG 24: Ấn Ký Phong Bì Đen
@@ -86,7 +86,7 @@ Gã trợ lý biến sắc hoàn toàn, quay phắt sang Lâm Hoàng kinh ngạc
 Lâm Hoàng cắn chặt môi, hai nắm tay siết cứng. Lần đầu tiên suốt ba năm cấp ba, ánh mắt gã thiếu gia không còn vẻ ngông cuồng hay hèn nhát trốn tránh mà hiện lên nét ăn năn nặng trĩu:
 “Hai mươi năm trước bố cháu hại chết người ta, tối qua suýt chút nữa cháu đã đền mạng dưới miệng giếng rồi! Chú về nói với bố cháu đừng bưng bít nữa — không giấu nổi đâu!”
 
-Vừa dứt câu, điện thoại trong túi áo vest gã trợ lý lập tức rung dồn dập. Gã nghe máy vài giây, sắc mặt tối sầm lại: phóng viên báo tỉnh vừa liên hệ thẳng tới văn phòng công ty *Lâm Thành Đạt* và Ban Giám Hiệu trường để xác minh hồ sơ năm 2004! Không còn đường uy hiếp, gã trợ lý ném lại cái nhìn lạnh ngắt rồi quay gót lên xe đen phóng mất.
+Vừa dứt câu, điện thoại trong túi áo vest gã trợ lý bỗng rung dồn dập. Gã nghe máy vài giây, sắc mặt tối sầm lại: phóng viên báo tỉnh vừa liên hệ thẳng tới văn phòng công ty *Lâm Thành Đạt* và Ban Giám Hiệu trường để xác minh hồ sơ năm 2004! Không còn đường uy hiếp, gã trợ lý ném lại cái nhìn lạnh ngắt rồi quay gót lên xe đen phóng mất.
 
 Suốt buổi chiều hôm đó, câu chuyện nữ sinh lớp 12A bị vu oan hai mươi năm trước cùng hình ảnh lá đơn kêu oan nhòe nước mắt nhanh chóng lan rộng khắp mạng xã hội Quy Nhơn. Trước áp lực dư luận và cơ quan chức năng, nhà trường buộc phải ra thông báo tạm phong tỏa, rà soát lại Khu Phòng Học Cũ.
 
@@ -129,7 +129,7 @@ Kế tiếp là lễ siêu độ chân hồn Nguyễn Ngọc Lan.
 
 Trên bàn thờ đặt ngay ngắn hai mảnh trâm bạc gãy cùng bản in bài báo minh oan chiều nay — ghi cả lời khóc nghẹn của cha mẹ cô khi biết con gái mình hoàn toàn vô tội. Thấy Thiên vẫn giữ mắt thường, ông nội không để cháu tốn thêm lá phù khai nhãn nào (trong túi Thiên vẫn còn nguyên ba trên năm lá dự phòng); ông chấm hai đầu ngón tay vào bát nước hương hoa trên pháp đàn, nhẹ nhàng điểm ngang ấn đường cậu.
 
-Luồng thanh khí mát rượi từ tu vi thiên sư lan qua mi tâm, lập tức mở ra tầm nhìn âm dương sáng trong êm dịu mà không hề cay rát hay hao khí như ngoại vật *phù hóa thủy*.
+Luồng thanh khí mát rượi từ tu vi thiên sư lan qua mi tâm, mở ra ngay tầm nhìn âm dương sáng trong êm dịu mà không hề cay rát hay hao khí như ngoại vật *phù hóa thủy*.
 
 “Mở *Ngũ Hành Dưỡng Hồn Quan* đi cháu,” ông nội nói khẽ.
 
@@ -147,7 +147,7 @@ Tàn hương siêu độ vừa lắng xuống giữa khoảng sân thanh bình, 
 
 Vừa chạm mắt vào những nét xoắn ngược sắc lẹm rỉ mùi máu khô trên mặt đồng, bàn tay vốn vững như bàn thạch của ông nội khẽ rung lên một nhịp — nước trong chén cúng sóng sánh tràn vài giọt xuống nền gạch.
 
-Sắc mặt vị thiên sư hơn bảy mươi tuổi lần đầu tiên từ ngày Thiên khôn lớn đến giờ lập tức biến sắc nặng nề.
+Lần đầu tiên kể từ ngày Thiên khôn lớn, sắc mặt vị thiên sư hơn bảy mươi tuổi biến hẳn, nặng nề u ám.
 
 ***
 
@@ -176,11 +176,11 @@ Thiên nuốt khan: “Vậy gã tà sư nhận tiền của ông Lâm Thành Đ
 Lồng ngực Thiên nóng lên một luồng khí mạnh mẽ. Cậu cúi đầu chắp tay đáp gọn:
 “Dạ, cháu hiểu rồi ạ!”
 
-Sáng hôm sau, nắng hè Quy Nhơn rọi sáng hiên nhà ba tầng, tiếng ve râm ran trên tán cây ngoài phố như xóa sạch dư âm u ám của chuỗi ngày kinh hoàng vừa qua. Thiên vừa ăn sáng xong ở tầng trệt, đang soạn lại tập đề ôn thi đại học chuẩn bị sang đón Kiều Phương đi học thì điện thoại trên bàn đột ngột đổ chuông dồn dập.
+Sáng hôm sau, nắng hè Quy Nhơn rọi sáng hiên nhà ba tầng, tiếng ve râm ran trên tán cây ngoài phố như xóa sạch dư âm u ám của chuỗi ngày kinh hoàng vừa qua. Thiên vừa ăn sáng xong ở tầng trệt, đang soạn lại tập đề ôn thi đại học chuẩn bị sang đón Kiều Phương đi học thì điện thoại trên bàn bỗng đổ chuông dồn dập.
 
 Màn hình hiện tên Lâm Hoàng.
 
-Thiên bấm nghe, lập tức giật mình trước giọng nói lạc hẳn đi vì kinh hoàng cực độ từ đầu dây bên kia:
+Thiên bấm nghe, giật mình ngay trước giọng nói lạc hẳn đi vì kinh hoàng cực độ từ đầu dây bên kia:
 
 *“Thiên ơi! Công an tỉnh vừa tới khám xét nhà tao sau khi báo phanh phui vụ năm 2004! Tao đứng ngoài cửa phòng làm việc nhìn vô… lúc bố tao buộc phải mở két sắt thì bên trong trống trơn sạch cả ba chiếc phong bì đen lẫn cuốn sổ chuyển tiền! Cửa phòng khóa kín, camera không quay được ai ra vô, két sắt cũng không hề có vết cạy phá nào hết!”*
 
@@ -198,11 +198,11 @@ TP. Hồ Chí Minh — đúng thành phố mà chỉ ít tuần nữa sau kỳ t
 
 Thiên dặn Lâm Hoàng bình tĩnh giữ nguyên liên lạc rồi bấm tắt máy.
 
-Đúng ngay khoảnh khắc tiếng tút ngắt cuộc gọi vừa dứt, từ trên gian thờ tầng ba yên tĩnh bỗng vọng xuống một âm thanh nhỏ mà sắc lạnh đến rợn người — nghe rõ mồn một giữa buổi sáng nắng gắt:
+Đúng ngay khoảnh khắc tiếng tút ngắt cuộc gọi vừa dứt, từ trên gian thờ tầng ba yên tĩnh bỗng vọng xuống một âm thanh nhỏ mà sắc lạnh đến rợn người — vang khô khốc giữa buổi sáng nắng gắt:
 
 *Tách!*
 
-Thiên lập tức quay phắt người lao vội lên cầu thang. Đẩy cửa bước vào gian thờ, cậu đi thẳng tới bàn thờ gỗ, mở nắp chiếc hộp niêm phong vừa cất tối qua.
+Thiên quay phắt người, lao vội lên cầu thang. Đẩy cửa bước vào gian thờ, cậu đi thẳng tới bàn thờ gỗ, mở nắp chiếc hộp niêm phong vừa cất tối qua.
 
 Đồng tử Thiên co rút lại.
 

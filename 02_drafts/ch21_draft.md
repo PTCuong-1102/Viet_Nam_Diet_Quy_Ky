@@ -1,7 +1,7 @@
 ---
 chapter: 21
 arc: "Hồi 2: Khu Phòng Học Cũ"
-word_count: 4380
+word_count: 4382
 status: edited
 ---
 CHƯƠNG 21: Tịnh Sát Xuất Vỏ
@@ -147,11 +147,11 @@ Tiếng kim khí mảnh mà sắc lẹm vang lên giữa căn phòng ngủ. Ch�
 
 Thiên dùng tay phải rút thẳng lưỡi đao ra khỏi vỏ.
 
-Thanh đao chỉ nhỉnh hơn dao găm cỡ lớn một chút, đúc từ thứ hợp kim sáng lạnh như bạc không một vết rỉ suốt ngàn năm; trên thân khắc hoa văn cổ tinh xảo và một chữ *“Sát”* sâu hoắm. Ngay khoảnh khắc chữ *“Sát”* thoát khỏi vỏ *“Tịnh”*, một luồng hàn khí sắc lạnh ngàn năm tức khắc tràn ngập cả căn phòng. Mùi bùn giếng tanh nồng bị ép dạt hẳn ra ngoài trong chớp mắt, lớp sương trên gương bàn học và tủ kính đồng loạt đông lạnh nứt rạn kêu *tách tách*. Bóng ma trên trần nhà rít lên đầy cảnh giác, bản năng âm vật lập tức nhận ra thứ đại sát vật trước mặt.
+Thanh đao chỉ nhỉnh hơn dao găm cỡ lớn một chút, đúc từ thứ hợp kim sáng lạnh như bạc không một vết rỉ suốt ngàn năm; trên thân khắc hoa văn cổ tinh xảo và một chữ *“Sát”* sâu hoắm. Ngay khoảnh khắc chữ *“Sát”* thoát khỏi vỏ *“Tịnh”*, một luồng hàn khí sắc lạnh ngàn năm tức khắc tràn ngập cả căn phòng. Mùi bùn giếng tanh nồng bị ép dạt hẳn ra ngoài trong chớp mắt, lớp sương trên gương bàn học và tủ kính đồng loạt đông lạnh nứt rạn kêu *tách tách*. Bóng ma trên trần nhà rít lên đầy cảnh giác, bản năng âm vật nhận ra ngay thứ đại sát vật trước mặt.
 
-Song cái giá cho người cầm non tu vi cũng ập xuống tức thì.
+Song cái giá dành cho kẻ tu vi non kém cầm đao cũng ập xuống ngay nhịp thở ấy.
 
-Vừa nắm trần cán đao, sát khí cuồng bạo từ chữ *“Sát”* liền phản xung ngược lên cổ tay phải Thiên. Bàn tay cậu tê buốt như bóp chặt khối sắt ngâm băng, gân xanh trên mu bàn tay nổi hằn cứng đờ. Thanh đao như con thú cổ đại vừa tỉnh giấc, hút rút ngược dương khí trong lồng ngực cậu từng đợt dữ dội khiến đầu óc quay cuồng, tai ù đặc, trước mắt tối sầm từng mảng.
+Vừa nắm trần cán đao, sát khí cuồng bạo từ chữ *“Sát”* liền phản xung ngược lên cổ tay phải Thiên. Bàn tay cậu tê buốt như bóp chặt khối sắt ngâm băng, gân xanh trên mu bàn tay nổi hằn cứng đờ. Thanh đao như con thú cổ đại vừa tỉnh giấc, rút ngược dương khí trong lồng ngực cậu từng đợt dữ dội khiến đầu óc quay cuồng, tai ù đặc, trước mắt tối sầm từng mảng.
 
 Cậu không thể giữ nó quá ba nhịp thở. Chần chừ thêm một giây, chính sát khí của Tịnh Sát đao sẽ đánh sập ba ngọn dương hỏa của cậu trước.
 
@@ -165,7 +165,7 @@ Lưỡi Tịnh Sát đao lướt qua đâu, tầng âm khí đặc quánh rẽ p
 
 Mảnh kính cửa vỡ tung tóe vào đêm đen. Một tiếng thét rít chói tai — sắc nhọn như hàng chục móng tay cào điên cuồng lên thành đá tổ ong — dội khắp con hẻm nhỏ, khiến lũ chó trong xóm sủa hoảng loạn rồi cúp đuôi im bặt. Tà áo trắng vấy đỏ của bóng ma rách toác một đường chéo sâu hoắm, khói đỏ đen phun ra cuồn cuộn.
 
-Trọng thương nặng nhưng phân thân ấy vẫn không bị tiêu diệt. Giữa gió đêm ngoài ban công, thân hình nó co rúm rồi tan thành một dải khói đỏ đen mỏng quắt, lượn vút qua các mái tôn tối đen hướng thẳng về phía trường THPT Quy Nhơn. Trước lúc dải khói khuất sau rặng cây, bốn chữ khàn đục, ướt sũng như vọng lên từ đáy giếng sâu rít thẳng vào đầu Thiên:
+Dù trọng thương, phân thân ấy vẫn không bị tiêu diệt. Giữa gió đêm ngoài ban công, thân hình nó co rúm rồi tan thành một dải khói đỏ đen mỏng quắt, lượn vút qua các mái tôn tối đen hướng thẳng về phía trường THPT Quy Nhơn. Trước lúc dải khói khuất sau rặng cây, bốn chữ khàn đục, ướt sũng như vọng lên từ đáy giếng sâu rít thẳng vào đầu Thiên:
 
 *“Trả lại… cho ta…”*
 

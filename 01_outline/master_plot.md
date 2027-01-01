@@ -1,6 +1,6 @@
 # Master Plot — Việt Nam Diệt Quỷ Ký
 
-> Dàn ý vĩ mô toàn truyện, cấu trúc các Hồi (Arc) đã có (tính đến hết **Chương 27 — tổng 103.932 từ nội dung**) và các nút thắt/gài cắm (setups) chưa được giải gỡ.
+> Dàn ý vĩ mô toàn truyện, cấu trúc các Hồi (Arc) đã có (tính đến hết **Chương 27 — tổng 103.926 từ nội dung**) và các nút thắt/gài cắm (setups) chưa được giải gỡ.
 
 ---
 
@@ -20,7 +20,7 @@
 - **Mốc thời gian hiện tại (mở đầu Ch 10):** Đầu năm lớp 12, **Bảo Mập** chuyển vào lớp Thiên, hai người nhận ra nhau. Hồi ức quay lại hè năm lớp 9 ở Đắk Lắk.
 - **Ch 10–16 (Hồi ức Đắk Lắk):** Thiên đi dạo gặp bệnh xá thời Pháp xây trên Mộ Huyệt, lặp lại con số **13**. Leo vào trong gặp **Nữ Y Tá Quỷ** (Hồng Y Quỷ, vô diện, guốc/giày đỏ, dao giải phẫu). Cứu Bảo Mập khỏi tủ thuốc đè trong phòng cấp cứu tầng trệt. Phát hiện công tắc biểu tượng **Baphomet/Satan** dưới sàn -> mật thất tà giáo thời Thế chiến II. Bảo Mập dịch nhật ký tiếng Pháp (1940–1942): tà giáo triệu hồi "ngài" để chống quân kháng chiến. Thiên lấy **dao găm Tây Âu hình rắn**. Hai đứa thoát qua lối bí mật sau kệ sách. Về khách sạn, ông nội thu/xem dao rồi trả lại, dặn *"sau này có thể cháu sẽ cần"* và âm thầm đi xử lý phần còn lại.
 
-### Hồi 2: Khu Phòng Học Cũ (Ch 17–24) — *31.508 từ — ĐÃ HOÀN THÀNH BẢN THẢO*
+### Hồi 2: Khu Phòng Học Cũ (Ch 17–24) — *31.502 từ — ĐÃ HOÀN THÀNH BẢN THẢO*
 - **Ch 17 (Lời đồn):** Thiên – Kiều Phương – Bảo Mập nghe tin đồn về bóng trắng và cặp đôi lớp 12D trốn học bổ túc hẹn hò ở Khu Phòng Học Cũ, ngất xỉu và hét *"quỷ áo đỏ"*.
 - **Ch 18 (Xác Chết Lửng Lơ Dưới Ánh Trăng Chết Chóc):** Tối học bổ túc ở tầng 3 nhìn xuống khu phòng học cũ có giếng cổ. Cả lớp nghe tiếng hét -> phát hiện xác treo cổ của cặp đôi **Nguyễn An & Hà Minh** trên gốc cây cổ thụ, mặt trắng bệch, cười rách mang tai.
 - **Ch 19 (Tử Thần Gõ Cửa):** Cảnh sát kết luận tự sát (dù mặc đồ trắng, không thư tuyệt mệnh). Tin đồn lan rộng (có nữ sinh thấy bóng *ma vô diện* mặc đồ trắng, thoáng màu đỏ gần góc cầu thang). Đúng **7 ngày sau**, giữa giờ ra chơi, một học sinh **rơi từ lầu 4** xuống đất tử vong đầy máu me.
